@@ -1,0 +1,159 @@
+db4ec0c 2026-12-14 07:30:52 -0500 README, LAUNCH_FACTS: referee outcome
+
+ LAUNCH_FACTS.md | 5 +++--
+ README.md       | 4 +++-
+ 2 files changed, 6 insertions(+), 3 deletions(-)
+405e2c8 2026-12-14 07:30:38 -0500 Referee R2 response: coverage wording, best-of-k and formal-limit caveats
+
+ LAUNCH_FACTS.md              |  3 ++-
+ README.md                    |  6 ++++--
+ README.md.cuts               |  1 +
+ REPORT.md                    | 34 +++++++++++++++++++++++-----------
+ referee/REFEREE_REPORT_R2.md | 40 ++++++++++++++++++++++++++++++++++++++++
+ referee/RESPONSE_R2.md       | 16 ++++++++++++++++
+ 6 files changed, 86 insertions(+), 14 deletions(-)
+95af7a1 2026-12-14 07:28:52 -0500 Referee R1 response: A5 real-data injections, controls and limits wording, C4 breakdown
+
+ LAUNCH_FACTS.md                     |  19 +-
+ README.md                           |  36 +-
+ README.md.cuts                      |   1 +
+ REPORT.md                           | 114 +++--
+ referee/REFEREE_REPORT_R1.md        | 105 +++++
+ referee/RESPONSE_R1.md              |  29 ++
+ results/injection_real_coverage.csv | 917 ++++++++++++++++++++++++++++++++++++
+ results/tables.md                   |  24 +-
+ src/inject_real.py                  |   3 +
+ src/opac.py                         |   2 +-
+ src/report_md.py                    |  23 +-
+ 11 files changed, 1208 insertions(+), 65 deletions(-)
+6e26a21 2026-12-14 07:21:42 -0500 A5: limit coverage check added before running it
+
+ FREEZE_AMENDMENTS.md            |   5 +
+ results/injection_real_miri.csv | 412 ++++++++++++++++++++++++++++++++++++++++
+ src/inject_real.py              |  31 ++-
+ 3 files changed, 438 insertions(+), 10 deletions(-)
+507953c 2026-12-14 07:14:45 -0500 A5 (post-outcome): real-spectrum injection check for MIRI tests, wording from referee R1
+
+ FREEZE_AMENDMENTS.md | 11 +++++++++++
+ src/inject_real.py   | 40 ++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 51 insertions(+)
+cda20ab 2026-12-14 07:14:00 -0500 REPORT: fresh-clone check results
+
+ REPORT.md | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+ec98242 2026-12-14 07:11:28 -0500 rerun_check: separate exact checks from pre-A3 secondary-null Monte Carlo noise
+
+ src/rerun_check.py | 15 +++++++++++----
+ 1 file changed, 11 insertions(+), 4 deletions(-)
+75d2b46 2026-12-14 07:11:03 -0500 STATUS: survey done, report written, referee R1 running
+
+ STATUS.md | 5 +++++
+ 1 file changed, 5 insertions(+)
+025b9f1 2026-12-14 07:10:52 -0500 rerun_check.py: fresh-clone comparison against reference per-test products
+
+ src/rerun_check.py | 35 +++++++++++++++++++++++++++++++++++
+ 1 file changed, 35 insertions(+)
+956cb94 2026-12-14 07:10:34 -0500 C5: POSEIDON reference tracked in tests/c5, test recomputes the comparison
+
+ tests/c5/c5_poseidon.npz | Bin 0 -> 880168 bytes
+ tests/c5/compare.py      |   3 ++-
+ tests/c5/poseidon_ref.py |   2 +-
+ tests/test_pipeline.py   |   2 ++
+ 4 files changed, 5 insertions(+), 2 deletions(-)
+e088fea 2026-12-14 07:07:28 -0500 REPORT, README, LAUNCH_FACTS, release files; POSEIDON path via env var
+
+ .gitignore               |   1 +
+ ACKNOWLEDGMENTS.md       |  23 +++++
+ CITATION.cff             |  11 +++
+ LAUNCH_FACTS.md          |  29 ++++++
+ LICENSE                  |   6 ++
+ README.md                |  63 +++++++++++++
+ README.md.cuts           |   8 ++
+ REPORT.md                | 223 +++++++++++++++++++++++++++++++++++++++++++++++
+ make_release.sh          |  20 +++++
+ requirements.txt         |   6 ++
+ results/tables.md        |  89 +++++++++++++++++++
+ src/download.sh          |  13 +++
+ src/opac.py              |   3 +-
+ src/report_md.py         |  42 +++++++++
+ tests/c5/poseidon_ref.py |   2 +-
+ 15 files changed, 537 insertions(+), 2 deletions(-)
+e72e92a 2026-12-14 07:03:58 -0500 Limits tables, figure, A4 timestamp fix
+
+ FREEZE_AMENDMENTS.md                |    2 +-
+ results/fig_limits.png              |  Bin 0 -> 128729 bytes
+ results/limits_by_planet.csv        |  768 +++++++++++
+ results/screened_passing_tests.json |    1 +
+ results/summary.json                |   31 +
+ results/tests_all.csv               | 2589 +++++++++++++++++++++++++++++++++++
+ src/figure.py                       |   27 +
+ src/report_tables.py                |    3 +-
+ 8 files changed, 3419 insertions(+), 2 deletions(-)
+5e6b1a6 2026-12-14 06:57:50 -0500 A4: unbound-atmosphere variant recorded, shard never loops on an error; test
+
+ FREEZE_AMENDMENTS.md   |  8 ++++++++
+ STATUS.md              |  1 +
+ src/detect.py          | 15 ++++++++++++++-
+ src/shard.py           | 15 ++++++++++++---
+ tests/test_pipeline.py |  9 +++++++++
+ 5 files changed, 44 insertions(+), 4 deletions(-)
+14cdeb3 2026-12-13 13:43:51 -0500 PARKED: resume point in STATUS.md
+
+ STATUS.md | 20 ++++++++++++++++++++
+ 1 file changed, 20 insertions(+)
+791896a 2026-12-13 12:03:31 -0500 A3: robust shard runner, identical-result speedups, smaller secondary nulls; test
+
+ FREEZE_AMENDMENTS.md   |  13 ++++
+ PRIOR_ART.md           |  29 ++++++++
+ indep/RESULTS.md       |  49 ++++++++++++++
+ indep/check.py         | 155 +++++++++++++++++++++++++++++++++++++++++++
+ indep/results.json     | 176 +++++++++++++++++++++++++++++++++++++++++++++++++
+ src/detect.py          |  42 ++++++++----
+ src/fm.py              |  30 +++++++--
+ src/run.py             |   3 +
+ src/shard.py           |  53 +++++++++++++++
+ src/supervise.sh       |   7 ++
+ tests/test_pipeline.py |  12 ++++
+ 11 files changed, 554 insertions(+), 15 deletions(-)
+9284624 2026-12-13 08:55:48 -0500 fix amendment timestamps
+
+ FREEZE_AMENDMENTS.md | 4 ++--
+ STATUS.md            | 3 ++-
+ 2 files changed, 4 insertions(+), 3 deletions(-)
+b7773fa 2026-12-13 08:55:42 -0500 A2: NF3 reader bug fix (CFC-115 merged; noise floor), regression test
+
+ FREEZE_AMENDMENTS.md   | 14 ++++++++
+ STATUS.md              |  4 +++
+ referee_prompt.txt     | 20 +++++++++++
+ src/candidates.py      | 80 ++++++++++++++++++++++++++++++++++++++++++++
+ src/opac.py            | 16 +++++++--
+ src/report_tables.py   | 68 ++++++++++++++++++++++++++++++++++++++
+ tests/test_pipeline.py | 90 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ 7 files changed, 289 insertions(+), 3 deletions(-)
+5618ac8 2026-12-13 08:41:58 -0500 Code, C5 forward-model check (PASS), controls C1-C3, amendment A1
+
+ FREEZE_AMENDMENTS.md        |  18 +++
+ data/spectra/PROVENANCE.csv | 353 ++++++++++++++++++++++++++++++++++++++++++++
+ data/spectra/pscomppars.csv |  79 ++++++++++
+ src/detect.py               | 218 +++++++++++++++++++++++++++
+ src/fm.py                   | 187 +++++++++++++++++++++++
+ src/ingest.py               | 123 +++++++++++++++
+ src/opac.py                 | 108 ++++++++++++++
+ src/run.py                  |  62 ++++++++
+ src/stats.py                |  90 +++++++++++
+ tests/c5/compare.py         |  23 +++
+ tests/c5/poseidon_ref.py    |  19 +++
+ 11 files changed, 1280 insertions(+)
+e308104 2026-12-13 08:31:00 -0500 FREEZE before any statistic; data provenance plan
+
+ .gitignore                                         |     7 +
+ FREEZE.md                                          |   125 +
+ STATUS.md                                          |     4 +
+ data/earth/aggi.html                               |  1645 +
+ data/earth/sf6_annmean_gl.txt                      |    74 +
+ data/spectra/archive_jwst_spectra.csv              |   414 +
+ data/spectra/urls.txt                              |   352 +
+ .../Totterdill_et_al_ACP_NF3_CFC115_IRspectra.rtf  | 64205 +++++++++++++++++++
+ .../acp-16-11451-2016-supplement-title-page.pdf    |   Bin 0 -> 57248 bytes
+ data/xsec/nf3/nf3.txt                              | 64201 ++++++++++++++++++
+ 10 files changed, 131027 insertions(+)

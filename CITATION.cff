@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Industrial-gas technosignatures in public JWST exoplanet spectra: a frozen survey of NO2, CFC-11, CFC-12, CF4, NF3 and SF6 with per-planet limits"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+date-released: 2026-12-14
+repository-code: "https://github.com/rpinho/jwst-industrial-gases-2026"
+keywords: [technosignatures, JWST, exoplanet atmospheres, transmission spectroscopy, CFC, NF3, SF6, NO2, pre-registration, null result, upper limits]

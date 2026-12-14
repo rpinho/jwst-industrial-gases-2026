@@ -1,0 +1,8 @@
+.venv/
+work/
+data/spectra/tbl/
+data/xsec/*.xsc
+data/xsec/*.zip
+logs/
+__pycache__/
+data/poseidon/

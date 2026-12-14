@@ -1,0 +1,31 @@
+{
+ "N_tests": 649,
+ "alpha": 0.01,
+ "n_spectra_with_tests": 323,
+ "n_planets": 75,
+ "n_pass_primary": 0,
+ "NO2_planets_with_X95": 63,
+ "NO2_best_logX95": -9.25,
+ "NO2_best_planet": "WASP-107 b",
+ "CFC11_planets_with_X95": 14,
+ "CFC11_best_logX95": -9.25,
+ "CFC11_best_planet": "WASP-107 b",
+ "CFC12_planets_with_X95": 14,
+ "CFC12_best_logX95": -9.5,
+ "CFC12_best_planet": "WASP-107 b",
+ "CF4_planets_with_X95": 11,
+ "CF4_best_logX95": -10.5,
+ "CF4_best_planet": "WASP-107 b",
+ "NF3_planets_with_X95": 35,
+ "NF3_best_logX95": -9.25,
+ "NF3_best_planet": "WASP-107 b",
+ "SF6_planets_with_X95": 9,
+ "SF6_best_logX95": -9.25,
+ "SF6_best_planet": "WASP-107 b",
+ "C4": {
+  "n_fake_tests": 18172,
+  "n_fake_over_threshold": 33,
+  "expected": 0.27999999999999997
+ },
+ "n_candidates": 0
+}

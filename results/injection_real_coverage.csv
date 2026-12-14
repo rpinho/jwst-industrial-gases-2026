@@ -1,0 +1,917 @@
+sid,pl_name,gas,kind,instrument,logXdet,logX95,log_inj,logX95_new,covered,TS,cstar,passed,logX_hat,known_sel
+S000,GJ 1214 b,CF4,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.5,-7.5,,True,0.557,13.405,False,-8.25,
+S000,GJ 1214 b,CF4,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.5,-7.0,,True,1.507,13.405,False,-7.5,
+S000,GJ 1214 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.0,-6.75,-6.75,,True,6.531,17.964,False,-6.75,CO2@0.01
+S000,GJ 1214 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.0,-6.75,-6.25,,True,7.035,17.964,False,-6.25,CO2@0.01
+S000,GJ 1214 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-7.5,-7.5,-7.0,True,3.13,17.696,False,-7.75,
+S000,GJ 1214 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-7.5,-7.0,-6.5,True,6.864,17.696,False,-7.25,
+S000,GJ 1214 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.25,-7.25,-6.0,True,0.635,16.619,False,-7.75,
+S000,GJ 1214 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.25,-6.75,-5.25,True,1.942,16.619,False,-6.75,
+S000,GJ 1214 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-6.75,-6.75,-5.75,True,0.691,18.699,False,-7.25,
+S000,GJ 1214 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-6.75,-6.25,-3.0,True,2.718,18.699,False,-4.0,
+S001,HAT-P-18 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.0,-6.0,-6.0,-5.5,True,0.391,16.927,False,-6.5,H2O@0.0001
+S001,HAT-P-18 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.0,-6.0,-5.5,-5.25,True,4.647,16.927,False,-5.75,H2O@0.0001
+S002,WASP-18 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.5,-3.25,-3.25,-3.0,True,0.362,16.967,False,-3.75,H2O@0.0001;CH4@0.01
+S002,WASP-18 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.5,-3.25,-2.75,-2.5,True,8.569,16.967,False,-3.0,H2O@0.0001;CH4@0.01
+S003,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.25,-7.25,-6.75,True,4.99,17.1,False,-7.25,CO2@1e-06
+S003,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.25,-6.75,-6.25,True,16.158,17.1,False,-6.75,CO2@1e-06;CO@0.0001
+S003,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-7.75,-7.75,-7.25,True,11.788,16.581,False,-7.75,CO2@1e-06
+S003,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-7.75,-7.25,-7.0,True,13.177,16.581,False,-7.25,CO2@1e-06;OCS@1e-06;H2S@0.01;H2O@0.01
+S004,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.25,-7.25,-6.75,True,4.486,17.259,False,-7.25,CO2@1e-06
+S004,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.25,-6.75,-6.25,True,22.85,17.259,True,-6.5,CO2@1e-06
+S004,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-7.75,-7.75,-7.25,True,21.382,16.504,True,-7.75,CO2@1e-06;SO2@0.01
+S004,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-7.75,-7.25,-7.0,True,41.756,16.504,True,-7.25,CO2@0.0001;NH3@0.01
+S005,WASP-39 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.0,-5.25,-5.25,-4.75,True,16.752,16.978,False,-5.25,H2O@0.0001;C2H2@0.0001;CO@0.01
+S005,WASP-39 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.0,-5.25,-4.75,-4.5,True,49.95,16.978,True,-4.75,H2O@0.0001;CO@0.01;C2H2@0.0001
+S007,GJ 486 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),,-1.75,-1.75,,True,0.228,9.952,False,-4.0,
+S007,GJ 486 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),,-1.75,-1.25,,True,0.408,9.952,False,-3.5,
+S007,GJ 486 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-5.0,-5.0,-4.0,True,0.0,15.833,False,,
+S007,GJ 486 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-5.0,-4.5,-2.75,True,0.0,15.833,False,,
+S008,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.75,-7.75,-7.5,True,0.0,17.597,False,,CO2@1e-06;CO@0.0001
+S008,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.75,-7.25,-7.0,True,1.48,17.597,False,-7.5,CO2@1e-06;CO@0.0001
+S008,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-7.75,-7.75,-7.25,True,7.652,16.89,False,-7.75,CO2@1e-06
+S008,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-7.75,-7.25,-7.0,True,12.05,16.89,False,-7.25,CO2@1e-06;OCS@1e-06;SO2@0.01;H2S@0.01
+S009,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-7.0,-6.25,True,8.122,17.207,False,-6.75,CO2@1e-06
+S009,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-6.5,-5.75,True,19.146,17.207,True,-6.25,CO2@1e-06
+S009,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.5,-7.5,-7.0,True,4.921,16.857,False,-7.5,CO2@1e-06;C2H2@0.01;C2H2@1e-06
+S009,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.5,-7.0,-6.25,True,15.066,16.857,False,-6.75,CO2@1e-06;NH3@0.01;CO@0.0001
+S010,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-7.25,-7.25,-6.75,True,0.415,17.5,False,-7.75,CO2@1e-06;OCS@1e-06
+S010,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-7.25,-6.75,-6.5,True,1.545,17.5,False,-7.25,CO2@1e-06
+S010,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.5,-7.75,-7.75,-7.25,True,11.039,16.858,False,-7.75,CO2@1e-06;OCS@1e-06
+S010,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.5,-7.75,-7.25,-7.0,True,23.561,16.858,True,-7.25,CO2@1e-06;OCS@1e-06;H2S@0.01
+S011,GJ 486 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.25,-3.25,,True,6.523,16.035,False,-3.0,
+S011,GJ 486 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.25,-2.75,,True,7.526,16.035,False,-2.75,
+S012,WASP-18 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.5,-3.25,-3.25,-2.75,True,1.763,17.848,False,-3.25,H2O@0.0001
+S012,WASP-18 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.5,-3.25,-2.75,-2.25,True,13.63,17.848,False,-2.75,H2O@0.0001
+S013,WASP-18 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.5,-3.0,-3.0,-2.5,True,5.552,17.788,False,-3.0,H2O@0.0001
+S013,WASP-18 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.5,-3.0,-2.5,-2.0,True,26.831,17.788,True,-2.5,H2O@0.0001
+S014,WASP-39 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.5,-8.0,-8.0,-7.5,True,4.264,17.326,False,-8.0,CO2@0.0001
+S014,WASP-39 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.5,-8.0,-7.5,-7.0,True,3.619,17.326,False,-7.5,H2S@0.01;OCS@1e-06
+S015,GJ 486 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-1.5,-4.0,-4.0,-2.0,True,8.611,18.602,False,-3.5,
+S015,GJ 486 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-1.5,-4.0,-3.5,-1.75,True,10.589,18.602,False,-3.25,
+S016,HD 149026 b,NO2,eclipse,Near Infrared Camera (NIRCam),-5.5,-6.0,-6.0,-5.5,True,1.886,17.084,False,-6.25,CO2@1e-06
+S016,HD 149026 b,NO2,eclipse,Near Infrared Camera (NIRCam),-5.5,-6.0,-5.5,-5.25,True,13.532,17.084,False,-5.5,CO2@1e-06
+S017,WASP-18 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.5,-3.25,-3.25,-3.0,True,0.146,17.548,False,-3.75,H2O@0.0001
+S017,WASP-18 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.5,-3.25,-2.75,-2.5,True,6.516,17.548,False,-3.0,H2O@0.0001
+S019,GJ 1214 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-9.0,-9.0,-9.0,True,0.0,17.504,False,,
+S019,GJ 1214 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-9.0,-8.5,-9.0,False,0.0,17.504,False,,
+S019,GJ 1214 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.75,-8.25,True,0.682,17.021,False,-9.0,
+S019,GJ 1214 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.25,-8.0,True,4.243,17.021,False,-8.5,OCS@0.01
+S019,GJ 1214 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.5,-7.5,-6.75,True,6.036,17.81,False,-7.5,OCS@0.01
+S019,GJ 1214 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.5,-7.0,-6.0,True,7.317,17.81,False,-7.0,OCS@0.01
+S019,GJ 1214 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.75,-8.75,-8.5,True,0.043,17.673,False,-9.75,
+S019,GJ 1214 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.75,-8.25,-8.0,True,2.052,17.673,False,-8.5,
+S019,GJ 1214 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.5,-8.5,-8.25,True,1.067,17.484,False,-9.25,OCS@0.01
+S019,GJ 1214 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.5,-8.0,-7.75,True,3.678,17.484,False,-8.5,OCS@0.01
+S020,LHS 475 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-6.0,-6.0,-6.0,True,0.0,11.066,False,,
+S020,LHS 475 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-6.0,-5.5,-6.0,False,0.0,11.066,False,,
+S021,K2-18 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),,-3.5,-3.5,,True,4.014,17.079,False,-3.0,
+S021,K2-18 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),,-3.5,-3.0,,True,5.205,17.079,False,-2.5,
+S021,K2-18 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-4.0,-6.5,-6.5,-5.0,True,0.257,17.76,False,-6.5,
+S021,K2-18 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-4.0,-6.5,-6.0,-4.75,True,2.312,17.76,False,-5.75,
+S022,K2-18 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),,-3.5,-3.5,-2.5,True,0.467,17.41,False,-4.5,CH4@0.01
+S022,K2-18 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),,-3.5,-3.0,-2.0,True,1.143,17.41,False,-3.75,CH4@0.01
+S023,LHS 475 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-2.25,-2.25,,True,0.0,7.935,False,,
+S023,LHS 475 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-2.25,-1.75,,True,0.0,7.935,False,,
+S023,LHS 475 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-3.75,-3.75,,True,7.418,18.143,False,-3.25,
+S023,LHS 475 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-3.75,-3.25,,True,9.674,18.143,False,-2.75,
+S024,LHS 475 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-4.75,-4.75,-1.5,True,0.006,15.77,False,-7.5,
+S024,LHS 475 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-4.75,-4.25,,True,0.21,15.77,False,-5.25,
+S025,WASP-17 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.25,-9.25,-8.75,True,0.616,17.496,False,-9.75,
+S025,WASP-17 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.25,-8.75,-8.25,True,3.299,17.496,False,-9.0,
+S025,WASP-17 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-8.75,-8.75,-8.25,True,0.0,17.497,False,,
+S025,WASP-17 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-8.75,-8.25,-8.0,True,0.85,17.497,False,-8.75,
+S025,WASP-17 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.0,-9.0,-8.75,True,0.0,17.918,False,,
+S025,WASP-17 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.0,-8.5,-8.25,True,1.282,17.918,False,-9.0,
+S025,WASP-17 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.0,-7.5,-7.5,-6.25,True,5.528,17.553,False,-7.0,
+S025,WASP-17 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.0,-7.5,-7.0,-6.0,True,8.436,17.553,False,-6.75,
+S025,WASP-17 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.5,-8.5,-8.25,True,0.0,17.619,False,,
+S025,WASP-17 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.5,-8.0,-7.75,True,1.355,17.619,False,-8.5,
+S025,WASP-17 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-8.25,-8.25,-7.0,True,3.069,17.105,False,-8.25,
+S025,WASP-17 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-8.25,-7.75,-6.5,True,4.82,17.105,False,-8.0,
+S026,WASP-17 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.25,-9.25,-8.75,True,0.762,17.342,False,-9.5,
+S026,WASP-17 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.25,-8.75,-8.25,True,3.75,17.342,False,-9.0,
+S026,WASP-17 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.25,-8.25,-7.75,True,3.589,17.312,False,-8.5,
+S026,WASP-17 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.25,-7.75,-7.25,True,8.171,17.312,False,-8.0,
+S026,WASP-17 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.75,-8.25,True,3.127,16.83,False,-8.75,
+S026,WASP-17 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.25,-7.5,True,9.302,16.83,False,-8.25,
+S026,WASP-17 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-7.75,-7.75,-7.0,True,3.959,17.275,False,-7.75,
+S026,WASP-17 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-7.75,-7.25,-6.5,True,6.673,17.275,False,-7.25,
+S026,WASP-17 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.75,-8.75,-8.5,True,0.0,17.394,False,,
+S026,WASP-17 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.75,-8.25,-8.0,True,0.408,17.394,False,-8.75,
+S026,WASP-17 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-8.25,-8.25,-6.75,True,6.845,17.213,False,-7.75,
+S026,WASP-17 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-8.25,-7.75,-6.0,True,9.322,17.213,False,-7.5,
+S027,WASP-107 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.75,-9.75,-9.5,True,0.485,17.165,False,-10.25,SO2@1e-06;H2O@0.0001;H2S@1e-06;SO2@0.0001
+S027,WASP-107 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.75,-9.25,-9.0,True,3.128,17.165,False,-9.75,SO2@1e-06;H2S@1e-06;H2O@0.0001
+S027,WASP-107 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-9.0,-8.5,True,2.496,17.32,False,-9.25,SO2@1e-06;H2O@0.0001;SO2@0.0001
+S027,WASP-107 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-8.5,-8.25,True,6.717,17.32,False,-8.75,SO2@1e-06;H2O@0.0001;CO2@0.01;SO2@0.0001
+S027,WASP-107 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.25,-9.25,-8.75,True,2.671,16.285,False,-9.25,SO2@1e-06;H2O@0.0001;SO2@0.0001
+S027,WASP-107 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.25,-8.75,-8.5,True,13.221,16.285,False,-8.75,SO2@1e-06;H2O@0.0001;SO2@0.0001
+S027,WASP-107 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.0,-9.0,-8.5,True,1.539,17.307,False,-9.25,SO2@1e-06;H2O@0.0001;SO2@0.0001
+S027,WASP-107 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.0,-8.5,-8.0,True,6.273,17.307,False,-8.75,SO2@1e-06;H2O@0.0001;SO2@0.0001
+S027,WASP-107 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.5,-8.5,-8.75,False,0.561,17.521,False,-9.5,H2S@1e-06;SO2@1e-06;SO2@0.0001;C2H2@0.0001
+S027,WASP-107 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.5,-8.0,-8.0,True,4.462,17.521,False,-8.5,H2S@1e-06;NH3@1e-06;SO2@1e-06;C2H2@1e-06;SO2@0.0001;CH4@0.01
+S027,WASP-107 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-9.0,-8.0,True,14.498,17.718,False,-8.75,SO2@1e-06;H2O@0.0001;SO2@0.0001
+S027,WASP-107 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-8.5,-7.75,True,21.323,17.718,True,-8.25,SO2@1e-06;H2O@0.0001;SO2@0.0001
+S028,WASP-107 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-10.0,-10.0,-9.5,True,1.197,16.983,False,-10.25,SO2@1e-06;H2O@1e-06;H2S@0.01
+S028,WASP-107 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-10.0,-9.5,-9.25,True,5.08,16.983,False,-9.75,SO2@1e-06;H2O@1e-06;H2S@1e-06
+S028,WASP-107 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-9.0,-8.75,True,4.084,17.044,False,-9.25,SO2@1e-06;H2O@1e-06;CO2@1e-06;SO2@0.01
+S028,WASP-107 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-8.5,-8.25,True,14.664,17.044,False,-8.75,SO2@1e-06;H2O@1e-06;CO2@0.0001;SO2@0.01
+S028,WASP-107 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.5,-9.5,-9.25,True,0.529,15.808,False,-10.0,SO2@1e-06;H2O@1e-06;SO2@0.0001
+S028,WASP-107 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.5,-9.0,-8.75,True,9.139,15.808,False,-9.25,SO2@1e-06;H2O@1e-06;SO2@0.0001
+S028,WASP-107 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.25,-9.25,-8.75,True,0.637,16.9,False,-9.5,SO2@1e-06;H2O@1e-06;SO2@0.01
+S028,WASP-107 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.25,-8.75,-8.25,True,5.498,16.9,False,-9.0,SO2@1e-06;H2O@1e-06;SO2@0.01
+S028,WASP-107 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.25,-9.25,-9.0,True,0.047,17.206,False,-10.25,SO2@1e-06;H2O@1e-06;SO2@0.0001;CO2@1e-06
+S028,WASP-107 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.25,-8.75,-8.5,True,5.455,17.206,False,-9.0,SO2@1e-06;SO2@0.0001;CO2@1e-06;H2O@1e-06
+S028,WASP-107 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.0,-9.0,-8.0,True,23.501,16.751,True,-8.5,SO2@1e-06;H2O@1e-06;SO2@0.0001;OCS@0.01
+S028,WASP-107 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.0,-8.5,-7.75,True,29.76,16.751,True,-8.25,SO2@1e-06;H2O@1e-06;SO2@0.0001;OCS@0.01
+S029,WASP-107 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.75,-9.75,-9.0,True,6.614,16.838,False,-9.5,HCN@0.01;H2O@0.0001;SO2@1e-06;H2S@0.01;HCN@1e-06;CH4@0.01;CH4@0.0001
+S029,WASP-107 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.75,-9.25,-9.25,True,0.72,16.838,False,-10.0,HCN@0.01;CH4@1e-06;H2O@1e-06;CH4@0.01;C2H2@0.0001
+S029,WASP-107 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-9.0,-8.75,True,1.225,16.677,False,-9.25,HCN@0.0001;H2O@1e-06;SO2@1e-06
+S029,WASP-107 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-8.5,-8.25,True,8.02,16.677,False,-8.75,SO2@1e-06;H2O@0.0001;CO2@0.0001;SO2@0.01
+S029,WASP-107 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.5,-9.5,-9.25,True,0.0,17.228,False,-11.75,SO2@1e-06;H2O@0.0001;SO2@0.0001
+S029,WASP-107 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.5,-9.0,-8.75,True,3.608,17.228,False,-9.25,SO2@1e-06;H2O@0.0001;SO2@0.0001
+S029,WASP-107 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.0,-9.0,-8.5,True,0.812,17.188,False,-9.25,HCN@0.0001;H2O@1e-06;SO2@1e-06
+S029,WASP-107 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.0,-8.5,-8.25,True,4.598,17.188,False,-8.75,HCN@0.01;H2O@0.0001;SO2@1e-06;SO2@0.01
+S029,WASP-107 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.75,-8.5,True,1.575,17.466,False,-9.25,H2S@0.01;SO2@1e-06;H2O@1e-06;SO2@0.0001;C2H2@1e-06
+S029,WASP-107 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.25,-8.0,True,6.928,17.466,False,-8.5,H2S@0.01;C2H2@0.01;SO2@1e-06;SO2@0.01;CO@0.01;OCS@1e-06;H2O@1e-06
+S029,WASP-107 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-9.0,-8.0,True,14.327,17.581,False,-8.75,HCN@0.0001;H2O@0.0001;SO2@1e-06;SO2@0.0001;H2S@0.01
+S029,WASP-107 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-8.5,-7.75,True,20.882,17.581,True,-8.25,HCN@0.0001;H2O@0.0001;SO2@1e-06;SO2@0.0001;H2S@0.01
+S030,LHS 475 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-4.5,-4.5,,True,1.294,16.961,False,-3.25,
+S030,LHS 475 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-4.5,-4.0,,True,3.584,16.961,False,-2.75,
+S033,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.25,-3.25,,True,6.944,16.677,False,-2.75,
+S033,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.25,-2.75,,True,8.451,16.677,False,-2.5,
+S034,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-4.25,-4.25,,True,0.79,16.471,False,-4.75,CO@0.01
+S034,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-4.25,-3.75,,True,2.381,16.471,False,-2.0,CO@0.01
+S035,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.5,-3.5,-1.0,True,5.013,16.982,False,-3.25,
+S035,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.5,-3.0,,True,6.336,16.982,False,-2.75,
+S036,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.5,-3.5,,True,5.72,16.619,False,-1.0,
+S036,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.5,-3.0,,True,7.436,16.619,False,-1.0,
+S037,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-4.0,-4.0,-2.0,True,2.055,16.876,False,-4.5,
+S037,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-4.0,-3.5,-1.5,True,2.974,16.876,False,-4.0,
+S038,WASP-96 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-5.25,-5.25,-4.75,True,1.201,17.07,False,-5.5,H2O@0.0001
+S038,WASP-96 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-5.25,-4.75,-4.25,True,6.128,17.07,False,-5.0,H2O@0.0001
+S039,L 168-9 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-1.5,-1.5,,True,0.049,6.561,False,-7.25,
+S039,L 168-9 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-1.5,-1.0,,True,0.05,6.561,False,-7.25,
+S041,LTT 9779 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.0,-4.25,-4.25,-3.75,True,1.933,16.954,False,-4.5,
+S041,LTT 9779 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.0,-4.25,-3.75,-3.5,True,6.912,16.954,False,-4.0,
+S042,WASP-77 A b,NF3,eclipse,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-5.25,-5.25,-4.5,True,17.874,17.226,True,-5.0,CO2@1e-06
+S042,WASP-77 A b,NF3,eclipse,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-5.25,-4.75,-4.0,True,39.993,17.226,True,-4.5,CO2@1e-06
+S042,WASP-77 A b,NO2,eclipse,Near Infrared Spectrograph (NIRSpec) - G395H,-5.5,-6.0,-6.0,-5.5,True,21.365,17.588,True,-6.0,
+S042,WASP-77 A b,NO2,eclipse,Near Infrared Spectrograph (NIRSpec) - G395H,-5.5,-6.0,-5.5,-5.0,True,48.453,17.588,True,-5.25,H2S@0.01
+S043,WASP-39 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.75,-9.75,-9.25,True,0.0,17.669,False,,
+S043,WASP-39 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.75,-9.25,-9.0,True,0.648,17.669,False,-9.75,
+S043,WASP-39 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.0,-8.0,-7.25,True,5.736,17.125,False,-8.0,CO2@0.0001
+S043,WASP-39 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.0,-7.5,-6.75,True,10.097,17.125,False,-7.5,CO2@0.0001
+S043,WASP-39 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.75,-8.25,True,4.72,17.201,False,-8.75,
+S043,WASP-39 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.25,-7.75,True,11.563,17.201,False,-8.25,
+S043,WASP-39 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.75,-7.75,-6.75,True,8.034,17.031,False,-7.5,
+S043,WASP-39 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.75,-7.25,-6.5,True,10.953,17.031,False,-7.25,
+S043,WASP-39 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.75,-8.5,True,0.271,17.216,False,-9.25,
+S043,WASP-39 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.25,-8.0,True,4.69,17.216,False,-8.5,
+S043,WASP-39 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-9.25,-9.25,-8.5,True,0.742,17.027,False,-9.5,
+S043,WASP-39 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-9.25,-8.75,-8.0,True,2.687,17.027,False,-9.0,
+S044,WASP-39 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.75,-7.75,True,8.366,17.534,False,-8.5,
+S044,WASP-39 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.75,-8.25,-7.5,True,9.859,17.534,False,-8.25,CH4@1e-06
+S044,WASP-39 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.75,-7.75,-6.75,True,3.341,17.185,False,-7.75,CO2@0.01
+S044,WASP-39 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.75,-7.25,-6.25,True,6.437,17.185,False,-7.25,CO2@0.01
+S044,WASP-39 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.5,-8.5,-8.0,True,3.908,17.2,False,-8.5,
+S044,WASP-39 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.5,-8.0,-7.5,True,9.076,17.2,False,-8.0,
+S044,WASP-39 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.0,-6.75,-6.75,-5.75,True,9.364,17.563,False,-6.5,
+S044,WASP-39 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.0,-6.75,-6.25,-5.5,True,12.195,17.563,False,-6.0,
+S044,WASP-39 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-9.0,-9.0,-8.75,True,0.0,17.283,False,,
+S044,WASP-39 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-9.0,-8.5,-8.5,True,0.095,17.283,False,-9.5,
+S044,WASP-39 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-8.0,-8.0,-6.25,True,5.163,17.63,False,-7.75,
+S044,WASP-39 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-8.0,-7.5,-5.75,True,7.318,17.63,False,-7.25,
+S045,WASP-39 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.0,-9.0,-8.5,True,2.525,17.453,False,-9.25,SO2@0.01
+S045,WASP-39 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.0,-8.5,-8.0,True,7.894,17.453,False,-8.75,SO2@0.01
+S045,WASP-39 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.0,-8.0,-7.25,True,8.966,17.209,False,-7.75,SO2@0.01
+S045,WASP-39 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.0,-7.5,-7.0,True,7.833,17.209,False,-7.75,CO2@0.01;SO2@1e-06
+S045,WASP-39 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.25,-8.25,-7.5,True,10.504,17.259,False,-8.0,
+S045,WASP-39 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.25,-7.75,-7.0,True,14.018,17.259,False,-7.75,H2S@0.01
+S045,WASP-39 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-7.5,-7.5,-6.5,True,8.267,17.344,False,-7.25,
+S045,WASP-39 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-7.5,-7.0,-6.25,True,10.956,17.344,False,-6.75,
+S045,WASP-39 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.0,-9.0,-9.0,True,0.0,16.33,False,,
+S045,WASP-39 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-9.0,-8.5,-8.5,True,0.0,16.33,False,,
+S045,WASP-39 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-8.75,-8.75,-7.75,True,2.013,17.152,False,-9.0,
+S045,WASP-39 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-8.75,-8.25,-7.25,True,4.2,17.152,False,-8.5,
+S046,WASP-43 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-8.0,-8.0,-7.5,True,0.0,16.898,False,-10.5,HCN@0.01;H2S@0.01
+S046,WASP-43 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-8.0,-7.5,-7.5,True,0.1,16.898,False,-8.75,HCN@0.01;H2O@0.01
+S046,WASP-43 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-7.25,-7.25,-6.75,True,0.327,17.518,False,-7.75,HCN@0.01;H2S@0.01
+S046,WASP-43 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-7.25,-6.75,-6.5,True,1.756,17.518,False,-7.25,NH3@0.01;OCS@0.01
+S046,WASP-43 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.0,-7.0,-6.25,True,2.554,16.931,False,-7.0,H2O@0.01;NH3@1e-06
+S046,WASP-43 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.0,-6.5,-5.25,True,5.485,16.931,False,-6.5,CH4@0.01;OCS@0.01
+S046,WASP-43 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),-5.0,-6.75,-6.75,-6.0,True,1.425,19.666,False,-7.0,HCN@0.01;H2S@0.01
+S046,WASP-43 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),-5.0,-6.75,-6.25,-5.75,True,2.914,19.666,False,-6.5,HCN@0.01;H2S@0.01
+S046,WASP-43 b,NO2,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.5,-6.5,-6.75,False,0.006,19.749,False,-8.5,CO@1e-06;SO2@0.0001
+S046,WASP-43 b,NO2,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.5,-6.0,-6.75,False,0.0,19.749,False,,SO2@0.01;SO2@0.0001
+S046,WASP-43 b,SF6,eclipse,Mid-Infrared Instrument (MIRI),,-6.5,-6.5,,True,1.207,15.967,False,-7.25,HCN@0.01;OCS@0.0001
+S046,WASP-43 b,SF6,eclipse,Mid-Infrared Instrument (MIRI),,-6.5,-6.0,,True,1.551,15.967,False,-7.0,HCN@0.01;OCS@0.0001
+S047,WASP-43 b,CF4,transmission,Mid-Infrared Instrument (MIRI),,-4.75,-4.75,,True,5.646,17.289,False,-3.75,
+S047,WASP-43 b,CF4,transmission,Mid-Infrared Instrument (MIRI),,-4.75,-4.25,,True,6.094,17.289,False,-3.25,
+S047,WASP-43 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-3.5,-6.25,-6.25,-4.25,True,3.171,17.852,False,-6.25,
+S047,WASP-43 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-3.5,-6.25,-5.75,-3.75,True,4.209,17.852,False,-5.75,
+S047,WASP-43 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-4.5,-7.75,-7.75,-7.25,True,0.0,16.864,False,,
+S047,WASP-43 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-4.5,-7.75,-7.25,-7.0,True,0.0,16.864,False,,
+S047,WASP-43 b,NF3,transmission,Mid-Infrared Instrument (MIRI),,-3.0,-3.0,,True,5.537,17.029,False,-2.25,
+S047,WASP-43 b,NF3,transmission,Mid-Infrared Instrument (MIRI),,-3.0,-2.5,,True,5.904,17.029,False,-1.75,
+S047,WASP-43 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-4.5,-5.0,-5.0,,True,6.795,17.233,False,-4.25,H2S@0.01
+S047,WASP-43 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-4.5,-5.0,-4.5,,True,6.949,17.233,False,-4.0,H2S@0.01
+S047,WASP-43 b,SF6,transmission,Mid-Infrared Instrument (MIRI),,-6.25,-6.25,-3.75,True,0.024,14.927,False,-9.0,
+S047,WASP-43 b,SF6,transmission,Mid-Infrared Instrument (MIRI),,-6.25,-5.75,-3.25,True,0.114,14.927,False,-8.25,
+S048,WASP-43 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),-7.0,-8.25,-8.25,-8.5,False,0.0,17.318,False,,HCN@0.01;OCS@1e-06
+S048,WASP-43 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),-7.0,-8.25,-7.75,-8.25,False,0.0,17.318,False,,HCN@0.01;OCS@1e-06
+S048,WASP-43 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.5,-6.5,-6.25,True,3.013,17.228,False,-7.0,H2O@1e-06;C2H2@0.0001
+S048,WASP-43 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.5,-6.0,-5.5,True,5.645,17.228,False,-6.5,OCS@0.01;OCS@1e-06
+S048,WASP-43 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.0,-7.0,-6.5,True,4.392,17.305,False,-7.0,OCS@0.01;CH4@0.0001
+S048,WASP-43 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.0,-6.5,-6.0,True,5.194,17.305,False,-6.75,OCS@0.01;CH4@0.01
+S048,WASP-43 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),-5.5,-7.0,-7.0,-6.5,True,0.252,18.449,False,-7.5,HCN@0.01;OCS@1e-06
+S048,WASP-43 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),-5.5,-7.0,-6.5,-6.25,True,1.724,18.449,False,-7.0,HCN@0.01;OCS@1e-06
+S048,WASP-43 b,NO2,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.25,-7.25,-7.0,True,0.0,18.019,False,,HCN@0.01
+S048,WASP-43 b,NO2,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.25,-6.75,-6.75,True,0.448,18.019,False,-7.5,HCN@0.01;SO2@0.0001
+S048,WASP-43 b,SF6,eclipse,Mid-Infrared Instrument (MIRI),,-7.25,-7.25,,True,1.974,16.349,False,-7.25,HCN@0.01;OCS@1e-06
+S048,WASP-43 b,SF6,eclipse,Mid-Infrared Instrument (MIRI),,-7.25,-6.75,,True,3.041,16.349,False,-6.75,HCN@0.01;OCS@1e-06
+S049,WASP-43 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-8.0,-8.0,-7.75,True,0.0,17.359,False,,H2O@0.0001;CO2@1e-06
+S049,WASP-43 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-8.0,-7.5,-7.5,True,0.109,17.359,False,-8.75,HCN@0.01;H2O@0.01
+S049,WASP-43 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.75,-6.75,-6.5,True,2.374,17.336,False,-7.0,H2O@0.01;OCS@0.01
+S049,WASP-43 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.75,-6.25,-5.75,True,2.76,17.336,False,-6.75,H2O@0.01;CO2@0.01
+S049,WASP-43 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.0,-7.0,-6.5,True,3.726,16.998,False,-7.0,H2O@0.01;OCS@0.01
+S049,WASP-43 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.0,-6.5,-4.5,True,4.108,16.998,False,-6.25,H2O@0.01;C2H2@0.0001
+S049,WASP-43 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),-5.0,-7.0,-7.0,-6.5,True,0.034,19.47,False,-8.0,H2O@0.0001;CO2@1e-06
+S049,WASP-43 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),-5.0,-7.0,-6.5,-6.25,True,0.193,19.47,False,-7.5,H2O@0.0001;NH3@1e-06
+S049,WASP-43 b,NO2,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.25,-6.25,-6.25,True,2.032,17.668,False,-6.75,SO2@0.01;OCS@0.01
+S049,WASP-43 b,NO2,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.25,-5.75,-6.0,False,3.506,17.668,False,-6.75,SO2@0.0001;CO@1e-06
+S049,WASP-43 b,SF6,eclipse,Mid-Infrared Instrument (MIRI),,-7.25,-7.25,-7.0,True,0.0,14.954,False,,H2O@0.0001;NH3@1e-06
+S049,WASP-43 b,SF6,eclipse,Mid-Infrared Instrument (MIRI),,-7.25,-6.75,-6.75,True,0.0,14.954,False,,H2O@0.0001;NH3@1e-06
+S050,WASP-43 b,CF4,transmission,Mid-Infrared Instrument (MIRI),,-4.5,-4.5,,True,5.829,17.085,False,-3.0,
+S050,WASP-43 b,CF4,transmission,Mid-Infrared Instrument (MIRI),,-4.5,-4.0,,True,6.232,17.085,False,-2.5,
+S050,WASP-43 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-3.5,-6.5,-6.5,-4.5,True,2.569,17.289,False,-6.5,
+S050,WASP-43 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-3.5,-6.5,-6.0,-4.0,True,3.657,17.289,False,-6.0,
+S050,WASP-43 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-4.5,-7.5,-7.5,-7.0,True,0.0,17.404,False,,
+S050,WASP-43 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-4.5,-7.5,-7.0,-6.5,True,0.067,17.404,False,-8.5,
+S050,WASP-43 b,NF3,transmission,Mid-Infrared Instrument (MIRI),,-2.75,-2.75,,True,6.03,17.068,False,-1.75,
+S050,WASP-43 b,NF3,transmission,Mid-Infrared Instrument (MIRI),,-2.75,-2.25,,True,6.323,17.068,False,-1.5,
+S050,WASP-43 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-4.0,-5.25,-5.25,,True,6.099,17.776,False,-4.75,H2S@0.01
+S050,WASP-43 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-4.0,-5.25,-4.75,,True,6.334,17.776,False,-4.5,H2S@0.01
+S050,WASP-43 b,SF6,transmission,Mid-Infrared Instrument (MIRI),,-6.25,-6.25,-3.75,True,0.071,14.956,False,-8.5,
+S050,WASP-43 b,SF6,transmission,Mid-Infrared Instrument (MIRI),,-6.25,-5.75,-3.0,True,0.203,14.956,False,-8.0,
+S051,WASP-43 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-8.25,-8.25,-8.25,True,0.0,17.348,False,,H2O@0.0001;CO2@1e-06
+S051,WASP-43 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-8.25,-7.75,-8.0,False,0.0,17.348,False,,H2O@0.0001;CO2@1e-06
+S051,WASP-43 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.75,-6.75,-6.5,True,1.081,17.564,False,-7.25,H2O@0.01;OCS@1e-06
+S051,WASP-43 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.75,-6.25,-5.75,True,1.24,17.564,False,-7.0,NH3@0.0001;CO2@0.01
+S051,WASP-43 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.0,-7.0,-6.5,True,4.935,17.23,False,-7.0,OCS@0.01;CO2@1e-06
+S051,WASP-43 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.0,-6.5,-4.25,True,0.57,17.23,False,-7.25,C2H2@0.0001;OCS@0.0001
+S051,WASP-43 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),,-7.0,-7.0,-6.75,True,0.037,19.608,False,-8.0,H2O@1e-06;CO2@1e-06
+S051,WASP-43 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),,-7.0,-6.5,-6.5,True,1.079,19.608,False,-7.25,H2O@1e-06;CO2@0.0001
+S051,WASP-43 b,NO2,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.25,-6.25,-6.5,False,1.627,16.827,False,-7.0,SO2@0.0001;CO@1e-06
+S051,WASP-43 b,NO2,eclipse,Mid-Infrared Instrument (MIRI),-6.0,-6.25,-5.75,-4.0,True,1.458,16.827,False,-4.5,SO2@0.0001;SO2@0.01
+S051,WASP-43 b,SF6,eclipse,Mid-Infrared Instrument (MIRI),,-7.5,-7.5,-6.75,True,0.561,16.596,False,-8.0,H2O@1e-06;CO2@1e-06
+S051,WASP-43 b,SF6,eclipse,Mid-Infrared Instrument (MIRI),,-7.5,-7.0,-6.5,True,0.985,16.596,False,-7.75,H2O@1e-06;CO2@0.0001
+S052,WASP-43 b,CF4,transmission,Mid-Infrared Instrument (MIRI),-3.0,-5.75,-5.75,,True,4.738,17.277,False,-5.0,
+S052,WASP-43 b,CF4,transmission,Mid-Infrared Instrument (MIRI),-3.0,-5.75,-5.25,-1.5,True,3.76,17.277,False,-5.25,C2H2@0.01
+S052,WASP-43 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-4.0,-6.75,-6.75,-5.25,True,1.19,17.379,False,-7.0,
+S052,WASP-43 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-4.0,-6.75,-6.25,-7.0,False,0.0,17.379,False,-10.0,CO2@0.0001
+S052,WASP-43 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-5.0,-8.0,-8.0,-7.75,True,0.0,17.063,False,,
+S052,WASP-43 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-5.0,-8.0,-7.5,-7.75,False,0.0,17.063,False,,
+S052,WASP-43 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-4.5,-6.75,-6.75,-4.5,True,3.088,17.653,False,-6.25,
+S052,WASP-43 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-4.5,-6.75,-6.25,-4.5,True,1.088,17.653,False,-7.0,CH4@0.0001
+S052,WASP-43 b,SF6,transmission,Mid-Infrared Instrument (MIRI),,-6.75,-6.75,-6.0,True,0.0,13.777,False,,
+S052,WASP-43 b,SF6,transmission,Mid-Infrared Instrument (MIRI),,-6.75,-6.25,-6.0,True,0.0,13.777,False,,
+S053,WASP-43 b,CF4,transmission,Mid-Infrared Instrument (MIRI),,-4.75,-4.75,,True,3.215,17.269,False,-4.75,OCS@1e-06;H2S@1e-06
+S053,WASP-43 b,CF4,transmission,Mid-Infrared Instrument (MIRI),,-4.75,-4.25,,True,3.678,17.269,False,-4.25,OCS@1e-06;H2S@1e-06
+S053,WASP-43 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-4.5,-7.5,-7.5,-7.25,True,0.0,17.412,False,,OCS@1e-06
+S053,WASP-43 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-4.5,-7.5,-7.0,-6.5,True,0.0,17.412,False,,OCS@1e-06
+S053,WASP-43 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-6.0,-8.0,-8.0,-8.0,True,0.0,16.998,False,,CO2@0.0001
+S053,WASP-43 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-6.0,-8.0,-7.5,-7.75,False,0.0,16.998,False,,CO2@0.0001
+S053,WASP-43 b,NF3,transmission,Mid-Infrared Instrument (MIRI),-1.5,-2.5,-2.5,,True,0.696,17.742,False,-1.5,H2O@0.01;H2O@0.0001
+S053,WASP-43 b,NF3,transmission,Mid-Infrared Instrument (MIRI),-1.5,-2.5,-2.0,,True,0.888,17.742,False,-1.25,H2O@0.01;H2O@0.0001
+S053,WASP-43 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-4.0,-5.25,-5.25,-4.75,True,0.376,18.081,False,-7.0,H2O@0.01;H2O@1e-06
+S053,WASP-43 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-4.0,-5.25,-4.75,-4.25,True,0.676,18.081,False,-6.75,H2O@0.01;H2O@1e-06
+S053,WASP-43 b,SF6,transmission,Mid-Infrared Instrument (MIRI),-1.5,-7.75,-7.75,-8.25,False,0.0,17.226,False,,
+S053,WASP-43 b,SF6,transmission,Mid-Infrared Instrument (MIRI),-1.5,-7.75,-7.25,-8.0,False,0.0,17.226,False,,
+S054,WASP-43 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.75,-7.75,-7.5,True,0.147,17.016,False,-8.5,HCN@0.01;H2S@0.01
+S054,WASP-43 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.75,-7.25,-7.5,False,0.255,17.016,False,-8.5,HCN@0.01;OCS@0.0001
+S054,WASP-43 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.25,-7.25,-7.0,True,0.186,17.119,False,-7.75,HCN@0.01;H2S@0.0001
+S054,WASP-43 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.25,-6.75,-6.75,True,0.933,17.119,False,-7.5,H2O@1e-06;C2H2@0.0001
+S054,WASP-43 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.0,-7.0,-6.5,True,5.423,16.847,False,-7.0,OCS@0.01;CO2@1e-06
+S054,WASP-43 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.0,-6.5,-4.5,True,4.065,16.847,False,-6.25,H2O@0.01;C2H2@0.0001
+S054,WASP-43 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),-5.0,-6.75,-6.75,-6.5,True,0.197,19.559,False,-7.5,HCN@0.01;OCS@1e-06
+S054,WASP-43 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),-5.0,-6.75,-6.25,-6.0,True,1.701,19.559,False,-7.0,H2O@1e-06;CO2@0.0001
+S054,WASP-43 b,NO2,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.25,-7.25,-6.75,True,0.198,17.828,False,-7.75,HCN@0.01;H2S@0.0001
+S054,WASP-43 b,NO2,eclipse,Mid-Infrared Instrument (MIRI),-6.5,-7.25,-6.75,-6.75,True,0.09,17.828,False,-7.75,HCN@0.01;CH4@1e-06
+S054,WASP-43 b,SF6,eclipse,Mid-Infrared Instrument (MIRI),,-6.75,-6.75,,True,1.702,15.508,False,-7.25,H2O@1e-06;CO2@0.0001
+S054,WASP-43 b,SF6,eclipse,Mid-Infrared Instrument (MIRI),,-6.75,-6.25,,True,2.561,15.508,False,-7.0,H2O@1e-06;CO2@0.0001
+S057,HD 209458 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.5,-7.5,-7.5,-7.25,True,17.282,16.68,True,-7.5,CO2@0.0001
+S057,HD 209458 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.5,-7.5,-7.0,-6.75,True,28.719,16.68,True,-7.0,CO2@1e-06;OCS@1e-06;CO2@0.01
+S058,HD 209458 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.0,-7.25,-7.25,-6.75,True,20.571,18.057,True,-7.0,CO2@1e-06;H2O@0.01;OCS@1e-06
+S058,HD 209458 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.0,-7.25,-6.75,-6.25,True,38.402,18.057,True,-6.75,CO2@1e-06;OCS@1e-06;H2O@0.01
+S061,WASP-107 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.25,-7.25,-6.75,True,18.07,17.602,True,-7.0,CO2@1e-06;SO2@0.0001;H2O@0.01
+S061,WASP-107 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.25,-6.75,-6.25,True,59.242,17.602,True,-6.5,CO2@1e-06;H2O@0.01;SO2@0.0001
+S061,WASP-107 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-8.0,-8.75,-8.75,-8.5,True,2.594,17.844,False,-9.0,CO2@1e-06;SO2@1e-06;H2O@0.01
+S061,WASP-107 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-8.0,-8.75,-8.25,-8.0,True,24.371,17.844,True,-8.25,CO2@1e-06;SO2@1e-06;H2O@0.01
+S062,WASP-107 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.5,-10.5,-10.5,-10.25,True,0.0,17.589,False,,SO2@1e-06;H2O@0.0001
+S062,WASP-107 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.5,-10.5,-10.0,-9.75,True,0.941,17.589,False,-10.5,SO2@1e-06;H2O@0.0001
+S062,WASP-107 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.25,-9.25,-8.75,True,2.322,17.081,False,-9.25,SO2@1e-06;H2O@0.0001
+S062,WASP-107 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.25,-8.75,-8.5,True,6.299,17.081,False,-9.0,SO2@1e-06;H2O@0.0001;CO2@1e-06
+S062,WASP-107 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.0,-9.0,-8.75,True,6.319,16.484,False,-9.25,SO2@1e-06;CH4@0.01;OCS@0.01;HCN@1e-06;OCS@0.0001
+S062,WASP-107 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.0,-8.5,-8.25,True,22.472,16.484,True,-8.75,SO2@1e-06;CH4@1e-06;OCS@0.01;HCN@1e-06;OCS@0.0001
+S062,WASP-107 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-8.75,-8.75,-8.25,True,10.866,17.156,False,-8.75,SO2@1e-06;H2O@0.0001
+S062,WASP-107 b,NF3,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-8.75,-8.25,-7.75,True,20.903,17.156,True,-8.25,SO2@1e-06;H2O@0.0001;SO2@0.01
+S062,WASP-107 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-9.0,-9.25,False,0.0,17.386,False,,SO2@1e-06;SO2@0.01
+S062,WASP-107 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,-8.5,-9.0,-8.5,-8.5,True,6.196,17.386,False,-9.0,SO2@1e-06;SO2@0.01
+S062,WASP-107 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.25,-9.25,-8.5,True,17.158,17.176,False,-9.0,SO2@1e-06;H2O@0.0001;SO2@0.01
+S062,WASP-107 b,SF6,transmission,Mid-Infrared Instrument (MIRI) - LRS,-9.0,-9.25,-8.75,-8.0,True,27.791,17.176,True,-8.5,SO2@1e-06;H2O@0.0001;SO2@0.01
+S063,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-8.0,-8.75,-8.75,-8.25,True,0.449,17.648,False,-9.0,CO2@1e-06
+S063,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-8.0,-8.75,-8.25,-8.0,True,7.753,17.648,False,-8.25,CO2@1e-06
+S064,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-5.5,-5.25,-5.25,-4.5,True,31.127,16.887,True,-5.0,CO2@1e-06;CO@0.01;CO@0.0001;SO2@1e-06
+S064,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-5.5,-5.25,-4.75,-4.25,True,37.389,16.887,True,-4.75,CO2@1e-06;CO@0.01;CO@0.0001;OCS@1e-06;SO2@0.01;CO2@0.0001
+S065,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-8.0,-8.75,-8.75,-8.25,True,0.247,17.207,False,-9.25,CO2@1e-06
+S065,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-8.0,-8.75,-8.25,-8.0,True,5.989,17.207,False,-8.5,CO2@1e-06
+S066,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-5.0,-5.25,-5.25,-4.75,True,25.407,17.553,True,-5.0,CO2@1e-06;CO@0.01;CO@0.0001;SO2@1e-06
+S066,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-5.0,-5.25,-4.75,-4.5,True,29.106,17.553,True,-4.75,CO2@1e-06;CO@0.01;CO@0.0001;OCS@1e-06
+S067,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-8.0,-8.5,-8.5,-8.0,True,2.122,16.112,False,-8.5,CO2@0.01
+S067,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-8.0,-8.5,-8.0,-7.75,True,8.061,16.112,False,-8.25,CO2@0.01;NH3@0.01
+S068,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-5.0,-5.5,-5.5,-5.0,True,11.093,17.541,False,-5.5,CO2@1e-06;CO@0.01
+S068,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-5.0,-5.5,-5.0,-4.5,True,18.038,17.541,True,-5.0,CO2@1e-06;CO@0.01;CO@0.0001
+S074,HD 189733 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.0,-7.25,-7.25,-7.0,True,6.236,17.415,False,-7.5,CO2@1e-06;H2O@0.0001;H2S@0.01
+S074,HD 189733 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.0,-7.25,-6.75,-6.75,True,14.219,17.415,False,-7.0,CO2@1e-06;H2S@0.01;H2S@0.0001;OCS@1e-06;H2O@0.01
+S075,HAT-P-18 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.5,-6.0,-6.0,-5.75,True,0.0,17.232,False,,H2O@1e-06
+S075,HAT-P-18 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.5,-6.0,-5.5,-5.25,True,0.103,17.232,False,-6.5,H2O@1e-06
+S076,WASP-80 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.0,-7.5,-7.5,-7.0,True,6.4,17.669,False,-7.5,
+S076,WASP-80 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.0,-7.5,-7.0,-6.75,True,13.395,17.669,False,-7.0,NH3@0.01
+S077,WASP-80 b,NO2,eclipse,Near Infrared Camera (NIRCam),,-4.75,-4.75,-3.0,True,7.912,18.485,False,-4.25,NH3@0.0001
+S077,WASP-80 b,NO2,eclipse,Near Infrared Camera (NIRCam),,-4.75,-4.25,-3.0,True,12.78,18.485,False,-4.0,NH3@0.0001
+S079,LHS 1140 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-2.5,-2.5,,True,0.151,11.092,False,-5.0,
+S079,LHS 1140 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-2.5,-2.0,,True,0.236,11.092,False,-4.5,
+S080,HAT-P-18 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.0,-6.25,-6.25,-6.0,True,0.0,17.175,False,,H2O@0.0001
+S080,HAT-P-18 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.0,-6.25,-5.75,-5.5,True,0.354,17.175,False,-6.5,H2O@0.0001
+S081,WASP-69 b,NO2,eclipse,Near Infrared Camera (NIRCam),-6.0,-6.75,-6.75,-6.25,True,1.57,16.695,False,-7.0,CO2@1e-06;CH4@0.0001
+S081,WASP-69 b,NO2,eclipse,Near Infrared Camera (NIRCam),-6.0,-6.75,-6.25,-6.25,True,5.501,16.695,False,-6.5,CO2@1e-06
+S082,WASP-39 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.0,-5.25,-5.25,-4.75,True,16.384,17.276,False,-5.0,H2O@0.0001
+S082,WASP-39 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.0,-5.25,-4.75,-4.25,True,35.303,17.276,True,-4.75,H2O@0.0001;H2S@1e-06
+S083,WASP-69 b,NO2,eclipse,Near Infrared Camera (NIRCam),-6.0,-6.75,-6.75,-6.25,True,0.762,17.649,False,-7.0,CO2@1e-06;CH4@0.0001
+S083,WASP-69 b,NO2,eclipse,Near Infrared Camera (NIRCam),-6.0,-6.75,-6.25,-6.0,True,2.706,17.649,False,-6.75,CO2@1e-06
+S084,WASP-69 b,CF4,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-9.25,-9.25,-9.0,True,0.0,16.894,False,,CH4@0.01
+S084,WASP-69 b,CF4,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-9.25,-8.75,-9.0,False,0.0,16.894,False,,CH4@0.01
+S084,WASP-69 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.5,-7.5,-7.0,True,3.434,17.462,False,-7.75,
+S084,WASP-69 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.5,-7.0,-6.5,True,2.488,17.462,False,-7.5,C2H2@0.01;NH3@0.01;CH4@0.01
+S084,WASP-69 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-7.5,-7.5,-7.0,True,9.565,17.023,False,-7.5,CH4@0.01;C2H2@0.0001;HCN@0.01
+S084,WASP-69 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-7.5,-7.0,-6.75,True,11.49,17.023,False,-7.25,CH4@0.01;C2H2@0.0001;HCN@0.01
+S084,WASP-69 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.5,-7.5,-6.5,True,3.631,20.064,False,-7.5,CH4@0.01
+S084,WASP-69 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.5,-7.0,-6.25,True,5.855,20.064,False,-7.0,CH4@0.01
+S084,WASP-69 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-8.0,-8.0,-8.0,True,0.0,19.344,False,,CH4@0.01
+S084,WASP-69 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-8.0,-7.5,-7.75,False,0.0,19.344,False,,
+S084,WASP-69 b,SF6,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-8.25,-8.25,,True,3.866,16.482,False,-8.25,CH4@0.01
+S084,WASP-69 b,SF6,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-8.25,-7.75,,True,5.564,16.482,False,-7.75,CH4@0.01
+S085,GJ 486 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),,-4.75,-4.75,,True,1.619,10.408,False,-5.75,
+S085,GJ 486 b,CF4,eclipse,Mid-Infrared Instrument (MIRI),,-4.75,-4.25,,True,1.625,10.408,False,-5.75,
+S085,GJ 486 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),,-6.0,-6.0,-5.25,True,0.003,13.927,False,-7.5,
+S085,GJ 486 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),,-6.0,-5.5,-4.25,True,0.52,13.927,False,-6.25,
+S085,GJ 486 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),,-6.5,-6.5,-6.25,True,0.0,17.364,False,,
+S085,GJ 486 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),,-6.5,-6.0,-6.0,True,0.009,17.364,False,-7.5,
+S085,GJ 486 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),,-3.25,-3.25,,True,6.178,13.349,False,-3.75,
+S085,GJ 486 b,NF3,eclipse,Mid-Infrared Instrument (MIRI),,-3.25,-2.75,,True,6.196,13.349,False,-3.75,
+S086,GJ 486 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),,-5.75,-5.75,-4.75,True,0.0,11.664,False,,
+S086,GJ 486 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI),,-5.75,-5.25,,True,0.034,11.664,False,-6.75,
+S086,GJ 486 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),,-6.25,-6.25,-6.0,True,0.0,14.392,False,,
+S086,GJ 486 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI),,-6.25,-5.75,-5.75,True,0.0,14.392,False,,
+S087,WASP-39 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.5,-7.75,-7.75,-7.25,True,8.916,16.285,False,-7.75,CO2@0.0001
+S087,WASP-39 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.5,-7.75,-7.25,-6.75,True,4.286,16.285,False,-7.25,H2S@0.01;OCS@1e-06
+S089,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.0,-8.0,-7.5,True,7.882,18.182,False,-8.0,
+S089,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.0,-7.5,-7.25,True,8.16,18.182,False,-7.75,H2S@0.0001
+S090,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-3.5,-4.75,-4.75,-4.5,True,3.387,17.545,False,-5.0,CO2@1e-06;CO@0.0001;SO2@1e-06;SO2@0.0001;NH3@1e-06
+S090,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-3.5,-4.75,-4.25,-4.25,True,3.573,17.545,False,-5.0,CO2@1e-06;CO@0.0001;SO2@1e-06
+S091,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-7.25,-7.25,-6.75,True,0.424,16.909,False,-7.5,H2O@1e-06;CO2@1e-06;H2O@0.0001;NH3@0.01;NH3@0.0001;CO2@0.01;H2S@0.01;CO@0.01;CO@0.0001;C2H2@0.01
+S091,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-7.25,-6.75,-6.25,True,4.063,16.909,False,-7.0,H2O@1e-06;CO2@1e-06;H2O@0.0001;NH3@0.01;NH3@0.0001;CO2@0.01;H2S@0.01;C2H2@0.01
+S091,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-8.0,-8.0,-7.5,True,0.08,16.602,False,-8.75,H2O@1e-06;CO2@1e-06;H2O@0.0001;NH3@0.01;NH3@0.0001;CO2@0.01;H2S@0.01;CO@0.01;CO@0.0001;C2H2@0.01;C2H2@0.0001
+S091,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-8.0,-7.5,-7.5,True,0.181,16.602,False,-8.5,H2O@0.0001;CO2@1e-06;NH3@0.01;NH3@0.0001;CO2@0.01;H2S@0.01;OCS@1e-06;OCS@0.01
+S095,GJ 9827 d,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.5,-4.5,-4.5,-4.0,True,7.564,17.652,False,-4.5,
+S095,GJ 9827 d,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.5,-4.5,-4.0,-3.5,True,18.596,17.652,True,-4.0,
+S096,HIP 67522 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-7.0,-6.5,True,8.482,17.363,False,-6.75,CO2@0.0001
+S096,HIP 67522 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-6.5,-6.0,True,26.744,17.363,True,-6.5,CO2@0.0001
+S096,HIP 67522 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.5,-8.5,-8.0,True,0.137,17.232,False,-9.0,CO2@0.0001
+S096,HIP 67522 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.5,-8.0,-7.75,True,5.839,17.232,False,-8.0,CO2@0.0001
+S097,HIP 67522 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.25,-7.25,-6.75,True,0.848,17.511,False,-7.5,CO2@0.0001;CO@0.0001
+S097,HIP 67522 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.25,-6.75,-6.25,True,7.079,17.511,False,-6.75,CO2@0.0001
+S097,HIP 67522 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.25,-8.25,-7.75,True,2.776,16.758,False,-8.25,CO2@0.0001;CO@0.0001
+S097,HIP 67522 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.25,-7.75,-7.5,True,4.344,16.758,False,-8.0,CO2@0.0001;OCS@0.01;C2H2@0.0001
+S098,HIP 67522 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-8.25,-8.25,-8.25,True,0.0,16.97,False,,CO2@0.0001;OCS@0.0001
+S098,HIP 67522 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-8.25,-7.75,-8.25,False,0.0,16.97,False,,CO2@0.0001;OCS@0.0001
+S098,HIP 67522 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.5,-8.5,-8.5,True,0.0,17.96,False,,CO2@0.0001;OCS@0.0001
+S098,HIP 67522 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.5,-8.0,-8.0,True,0.0,17.96,False,,CO2@0.0001;OCS@0.0001
+S099,GJ 1132 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-5.25,-5.25,,True,0.0,6.723,False,,
+S099,GJ 1132 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-5.25,-4.75,,True,0.0,6.723,False,,
+S100,GJ 3470 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.0,-8.0,-8.0,-7.5,True,0.755,16.92,False,-8.25,C2H2@1e-06
+S100,GJ 3470 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.0,-8.0,-7.5,-7.25,True,6.053,16.92,False,-7.75,C2H2@1e-06
+S101,GJ 3470 b,NO2,transmission,Near Infrared Camera (NIRCam),-4.0,-5.25,-5.25,-4.75,True,1.045,17.153,False,-5.75,CO2@1e-06
+S101,GJ 3470 b,NO2,transmission,Near Infrared Camera (NIRCam),-4.0,-5.25,-4.75,-4.5,True,3.844,17.153,False,-5.25,CO2@1e-06
+S103,L 98-59 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.0,-3.0,-2.5,True,4.088,16.756,False,-4.0,NH3@0.01
+S103,L 98-59 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.0,-2.5,-2.25,True,4.553,16.756,False,-3.75,NH3@0.01
+S107,55 Cnc e,NO2,eclipse,Near Infrared Camera (NIRCam),,-2.75,-2.75,,True,0.0,6.984,False,,
+S107,55 Cnc e,NO2,eclipse,Near Infrared Camera (NIRCam),,-2.75,-2.25,,True,0.0,6.984,False,,
+S113,55 Cnc e,NO2,eclipse,Near Infrared Camera (NIRCam),,-2.75,-2.75,,True,0.0,8.809,False,,
+S113,55 Cnc e,NO2,eclipse,Near Infrared Camera (NIRCam),,-2.75,-2.25,,True,0.0,8.809,False,,
+S114,GJ 1214 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-8.0,-8.0,-7.5,True,1.214,16.808,False,-8.25,CO2@0.01
+S114,GJ 1214 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-8.0,-7.5,-7.25,True,9.77,16.808,False,-7.5,CO2@0.01
+S115,GJ 1214 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-8.0,-8.0,-7.75,True,0.056,17.138,False,-8.75,
+S115,GJ 1214 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-8.0,-7.5,-7.25,True,4.161,17.138,False,-7.75,
+S116,GJ 1214 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.25,-7.25,-6.75,True,18.058,17.459,True,-7.0,
+S116,GJ 1214 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.25,-6.75,-6.25,True,27.084,17.459,True,-6.75,NH3@0.01
+S122,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-6.5,-7.25,-7.25,-6.75,True,1.143,16.924,False,-7.5,H2O@0.0001;CO2@1e-06;NH3@0.01;NH3@0.0001;NH3@1e-06;CO2@0.0001;CH4@1e-06;CO@0.01;CO@0.0001;H2O@0.01
+S122,WASP-39 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-6.5,-7.25,-6.75,-6.25,True,7.417,16.924,False,-6.75,H2O@0.0001;CO2@1e-06;NH3@0.01;NH3@0.0001;NH3@1e-06;CO2@0.0001;CH4@1e-06;CO@0.01;CO@0.0001;H2O@0.01
+S122,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-7.0,-8.0,-8.0,-7.5,True,1.31,17.607,False,-8.0,H2O@0.0001;CO2@1e-06;NH3@0.01;NH3@0.0001;NH3@1e-06;CO@0.01;CO@0.0001;C2H2@0.01
+S122,WASP-39 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-7.0,-8.0,-7.5,-7.25,True,8.207,17.607,False,-7.75,H2O@0.0001;CO2@1e-06;NH3@0.01;NH3@0.0001;NH3@1e-06;CO2@0.01;CH4@0.0001;CO@0.01
+S123,WASP-17 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-4.25,-4.25,-3.75,True,18.988,16.975,True,-4.25,H2O@0.0001;NH3@1e-06
+S123,WASP-17 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-4.25,-3.75,-3.5,True,16.958,16.975,False,-4.0,H2O@0.0001;NH3@1e-06;C2H2@0.0001;HCN@0.0001
+S124,WASP-17 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.5,-4.0,-4.0,-3.5,True,13.074,17.888,False,-4.0,H2O@0.01;NH3@1e-06
+S124,WASP-17 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.5,-4.0,-3.5,-3.5,True,8.411,17.888,False,-4.25,H2O@0.01;NH3@1e-06;C2H2@0.0001;HCN@0.0001
+S125,HD 189733 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.0,-7.0,-7.0,-6.5,True,7.171,16.522,False,-7.0,CO2@0.01;OCS@1e-06
+S125,HD 189733 b,NO2,transmission,Near Infrared Camera (NIRCam),-7.0,-7.0,-6.5,-6.25,True,15.271,16.522,False,-6.5,CO2@0.0001;OCS@1e-06;H2O@0.01
+S126,HD 189733 b,NO2,eclipse,Near Infrared Camera (NIRCam),-6.0,-6.75,-6.75,-6.25,True,0.304,17.43,False,-7.0,CO2@1e-06;H2O@0.01;CO@0.0001;OCS@0.01
+S126,HD 189733 b,NO2,eclipse,Near Infrared Camera (NIRCam),-6.0,-6.75,-6.25,-6.0,True,7.113,17.43,False,-6.25,CO2@1e-06;H2O@0.01;CO@0.0001;OCS@0.01
+S127,HD 189733 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.0,-8.0,-8.0,True,0.114,16.598,False,-8.75,CH4@0.01;H2S@1e-06;HCN@0.01;H2S@0.0001
+S127,HD 189733 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.0,-7.5,-7.5,True,4.022,16.598,False,-8.0,C2H2@0.01;H2S@0.0001;OCS@0.0001
+S127,HD 189733 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.0,-8.0,-7.75,True,3.244,17.903,False,-8.25,CH4@0.01;H2S@1e-06;HCN@0.01;OCS@0.0001;C2H2@0.01
+S127,HD 189733 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-8.0,-7.5,-7.25,True,11.463,17.903,False,-7.5,CH4@0.01;C2H2@0.0001;OCS@0.0001;H2S@1e-06;HCN@0.01
+S127,HD 189733 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.75,-7.75,-7.5,True,0.807,18.402,False,-8.25,CH4@0.01;CO2@0.01;H2O@1e-06;H2S@1e-06;OCS@1e-06
+S127,HD 189733 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.75,-7.25,-7.0,True,6.394,18.402,False,-7.5,CH4@0.01;H2O@1e-06;CO2@0.01;CO2@0.0001
+S127,HD 189733 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.5,-7.5,-7.5,True,0.475,16.781,False,-8.25,CO2@0.01;NH3@0.01;CH4@1e-06
+S127,HD 189733 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.5,-7.0,-7.0,True,3.738,16.781,False,-7.5,CO2@0.01;SO2@0.01;C2H2@1e-06;HCN@0.01;NH3@1e-06;C2H2@0.0001
+S127,HD 189733 b,SF6,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.25,-8.25,-7.75,True,8.803,16.75,False,-8.25,CH4@0.01;CO2@0.01;H2O@1e-06;H2S@1e-06
+S127,HD 189733 b,SF6,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.25,-7.75,-7.0,True,10.524,16.75,False,-7.75,CH4@0.01;CO2@0.01;H2O@1e-06;NH3@1e-06;CO2@1e-06
+S128,HD 189733 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.5,-7.5,-7.25,True,4.845,17.34,False,-7.75,C2H2@0.01;H2S@1e-06;OCS@0.0001
+S128,HD 189733 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.5,-7.0,-6.25,True,12.409,17.34,False,-7.0,C2H2@0.01;H2S@1e-06;SO2@0.0001;CO2@0.0001;OCS@0.0001;CO2@1e-06
+S128,HD 189733 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-7.75,-7.75,-7.25,True,7.714,16.756,False,-7.75,CO2@0.01;OCS@0.01;C2H2@0.0001;CH4@0.01;CO2@0.0001;CH4@0.0001
+S128,HD 189733 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.5,-7.75,-7.25,-6.75,True,12.453,16.756,False,-7.25,CH4@0.01;C2H2@0.0001;OCS@0.0001;H2S@1e-06;H2S@0.01
+S128,HD 189733 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.75,-7.75,-7.75,True,0.0,16.689,False,,CO2@0.01;H2O@1e-06;C2H2@0.0001;CH4@0.01;CH4@0.0001
+S128,HD 189733 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.75,-7.25,-7.25,True,1.828,16.689,False,-8.0,CO2@0.01;H2O@1e-06;CH4@0.01;CH4@0.0001
+S128,HD 189733 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.0,-7.0,-6.75,True,3.985,16.575,False,-7.25,SO2@0.0001;CO2@0.01;NH3@0.01;OCS@0.01;H2O@1e-06;C2H2@0.0001
+S128,HD 189733 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-7.0,-7.0,-6.5,-6.5,True,4.138,16.575,False,-7.25,SO2@0.0001;SO2@0.01;OCS@0.01;C2H2@0.01;H2O@1e-06;C2H2@0.0001
+S128,HD 189733 b,SF6,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.25,-8.25,-7.75,True,5.298,17.144,False,-8.5,CO2@0.0001;OCS@0.01;CH4@0.01;CH4@0.0001
+S128,HD 189733 b,SF6,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-8.0,-8.25,-7.75,-7.0,True,10.174,17.144,False,-8.0,CO2@0.0001;NH3@1e-06;NH3@0.0001;H2O@0.0001;CH4@0.01;CH4@0.0001
+S129,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-8.0,-8.75,-8.75,-8.5,True,0.048,17.584,False,-9.5,CO2@1e-06;NH3@0.0001
+S129,WASP-107 b,NO2,transmission,Near Infrared Camera (NIRCam),-8.0,-8.75,-8.25,-8.0,True,3.904,17.584,False,-8.5,CO2@0.0001;NH3@0.01
+S130,WASP-17 b,CF4,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.0,-7.0,,True,8.388,15.774,False,-5.0,
+S130,WASP-17 b,CF4,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.0,-6.5,,True,8.743,15.774,False,-5.0,
+S130,WASP-17 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-8.0,-8.0,-7.75,True,0.0,15.353,False,,
+S130,WASP-17 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-8.0,-7.5,-7.5,True,0.0,15.353,False,,
+S130,WASP-17 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.75,-7.75,-7.0,True,0.886,18.04,False,-8.0,
+S130,WASP-17 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.75,-7.25,-5.5,True,3.675,18.04,False,-7.5,
+S130,WASP-17 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-5.25,-5.25,,True,9.153,15.995,False,-5.5,
+S130,WASP-17 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-5.25,-4.75,,True,9.681,15.995,False,-5.0,
+S130,WASP-17 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-7.25,-7.25,-6.25,True,8.349,20.542,False,-7.0,
+S130,WASP-17 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-7.25,-6.75,-5.75,True,5.635,20.542,False,-7.0,SO2@0.0001
+S133,L 168-9 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.75,-3.75,-3.5,True,0.386,8.001,False,-5.5,
+S133,L 168-9 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.75,-3.25,-3.25,True,0.426,8.001,False,-5.5,
+S134,L 168-9 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-3.5,-3.5,,True,2.518,12.937,False,-4.75,
+S134,L 168-9 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-3.5,-3.0,,True,2.71,12.937,False,-4.5,
+S137,WASP-17 b,CF4,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.0,-7.0,,True,8.817,16.603,False,-5.0,
+S137,WASP-17 b,CF4,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.0,-6.5,,True,9.127,16.603,False,-3.5,
+S137,WASP-17 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-8.0,-8.0,-8.0,True,0.0,15.549,False,,
+S137,WASP-17 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-8.0,-7.5,-8.0,False,0.0,15.549,False,,
+S137,WASP-17 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-8.0,-8.0,-7.5,True,0.211,18.226,False,-8.5,
+S137,WASP-17 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-8.0,-7.5,-6.75,True,1.943,18.226,False,-7.75,
+S137,WASP-17 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-5.5,-5.5,-4.5,True,8.731,16.217,False,-6.0,
+S137,WASP-17 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-5.5,-5.0,,True,9.064,16.217,False,-5.5,
+S137,WASP-17 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.0,-7.25,-7.25,-6.25,True,5.47,20.6,False,-7.25,
+S137,WASP-17 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.0,-7.25,-6.75,-5.75,True,2.909,20.6,False,-7.0,SO2@0.0001
+S138,WASP-17 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.5,-4.75,-4.75,-4.0,True,65.222,17.613,True,-4.25,H2O@0.0001;CO2@0.0001;SO2@0.01;OCS@0.0001;CH4@0.0001;OCS@0.01;SO2@0.0001;CH4@1e-06
+S138,WASP-17 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.5,-4.75,-4.25,-3.75,True,138.276,17.613,True,-4.0,H2O@0.0001;CO2@0.0001;SO2@0.01;OCS@0.0001;CH4@0.0001;OCS@0.01;SO2@0.0001;CH4@1e-06
+S140,WASP-17 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-4.0,-4.0,-3.25,True,26.56,17.34,True,-3.75,H2O@0.0001;CO2@0.0001;HCN@1e-06;SO2@0.01;OCS@0.0001;HCN@0.0001;SO2@0.0001;SO2@1e-06
+S140,WASP-17 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-4.0,-3.5,-2.5,True,32.194,17.34,True,-3.0,H2O@0.0001;CO2@0.0001;HCN@1e-06;SO2@0.01;OCS@0.0001;SO2@0.0001;SO2@1e-06;HCN@0.0001;CO@0.01;CO@1e-06;OCS@0.01;CH4@1e-06;CH4@0.0001;H2S@1e-06
+S143,L 98-59 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-4.5,-4.5,-3.5,True,3.548,18.209,False,-4.75,
+S143,L 98-59 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-4.5,-4.0,-3.25,True,5.078,18.209,False,-4.5,
+S144,L 98-59 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-1.0,-4.75,-4.75,-4.0,True,2.118,17.862,False,-5.25,
+S144,L 98-59 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-1.0,-4.75,-4.25,-3.75,True,3.188,17.862,False,-5.0,
+S145,WASP-52 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.5,-5.25,-5.25,-4.75,True,7.863,17.294,False,-5.25,H2O@0.0001
+S145,WASP-52 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.5,-5.25,-4.75,-4.5,True,18.444,17.294,True,-4.75,H2O@0.0001;CO2@0.01
+S148,GJ 436 b,CF4,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.25,-7.25,,True,1.834,14.321,False,-7.5,
+S148,GJ 436 b,CF4,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.25,-6.75,,True,3.026,14.321,False,-7.0,
+S148,GJ 436 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-6.5,-6.5,,True,9.781,17.646,False,-1.75,
+S148,GJ 436 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-6.5,-6.0,,True,10.871,17.646,False,-1.25,
+S148,GJ 436 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-7.0,-7.0,,True,10.566,17.614,False,-6.25,CH4@0.01
+S148,GJ 436 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,-6.5,-7.0,-6.5,,True,11.49,17.614,False,-6.25,CH4@0.01
+S148,GJ 436 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-6.75,-6.75,-5.75,True,2.484,15.964,False,-6.75,
+S148,GJ 436 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-6.75,-6.25,-5.5,True,3.145,15.964,False,-6.25,
+S148,GJ 436 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.0,-7.0,-6.5,True,0.0,18.914,False,,
+S148,GJ 436 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.0,-6.5,-6.0,True,0.129,18.914,False,-7.75,
+S151,GJ 436 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-6.5,-6.5,,True,10.059,16.719,False,-5.75,
+S151,GJ 436 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-6.5,-6.0,,True,10.389,16.719,False,-5.5,
+S151,GJ 436 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.5,-7.5,-5.0,True,0.0,10.212,False,,
+S151,GJ 436 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-7.5,-7.0,-4.75,True,0.0,10.212,False,,
+S151,GJ 436 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-4.75,-4.75,-3.75,True,0.197,11.821,False,-7.0,
+S151,GJ 436 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-4.75,-4.25,-3.25,True,0.087,11.821,False,-7.25,
+S152,K2-18 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-2.75,-2.75,,True,8.715,16.218,False,-1.5,
+S152,K2-18 b,CF4,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-2.75,-2.25,,True,5.406,16.218,False,-3.0,SO2@0.0001
+S152,K2-18 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-6.5,-6.5,-5.25,True,0.018,16.913,False,-8.75,
+S152,K2-18 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-6.5,-6.0,-4.75,True,0.126,16.913,False,-7.75,
+S152,K2-18 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-3.0,-7.5,-7.5,-7.25,True,0.0,17.264,False,-10.25,
+S152,K2-18 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-3.0,-7.5,-7.0,-7.0,True,0.045,17.264,False,-9.0,
+S152,K2-18 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-6.75,-6.75,-6.25,True,0.0,16.337,False,,
+S152,K2-18 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-6.75,-6.25,-6.0,True,0.0,16.337,False,,
+S153,K2-18 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-6.25,-6.25,-5.25,True,0.0,16.726,False,,
+S153,K2-18 b,CFC11,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-6.25,-5.75,-4.75,True,0.003,16.726,False,-9.25,
+S153,K2-18 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-2.0,-7.25,-7.25,-6.75,True,0.017,17.535,False,-9.0,
+S153,K2-18 b,CFC12,transmission,Mid-Infrared Instrument (MIRI) - LRS,-2.0,-7.25,-6.75,-6.75,True,0.079,17.535,False,-8.75,
+S153,K2-18 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-6.5,-6.5,-5.75,True,0.0,15.853,False,,
+S153,K2-18 b,NO2,transmission,Mid-Infrared Instrument (MIRI) - LRS,,-6.5,-6.0,-5.5,True,0.0,15.853,False,,
+S154,L 98-59 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.75,-3.75,-2.75,True,1.415,13.942,False,-4.5,
+S154,L 98-59 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.75,-3.25,-2.5,True,1.729,13.942,False,-4.5,
+S156,L 98-59 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.75,-3.75,-2.5,True,1.37,13.969,False,-4.5,
+S156,L 98-59 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),,-3.75,-3.25,-2.25,True,1.708,13.969,False,-4.5,
+S158,LTT 9779 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.0,-4.0,-4.0,-3.5,True,0.018,17.425,False,-5.0,
+S158,LTT 9779 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.0,-4.0,-3.5,-3.0,True,1.509,17.425,False,-3.75,
+S163,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-4.5,-6.0,-6.0,-5.0,True,3.192,16.968,False,-6.0,
+S163,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-4.5,-6.0,-5.5,-4.75,True,6.975,16.968,False,-5.5,
+S164,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-4.5,-6.75,-6.75,-6.25,True,0.0,17.192,False,,
+S164,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-4.5,-6.75,-6.25,-6.0,True,0.011,17.192,False,-8.25,
+S165,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-6.75,-6.75,-6.25,True,0.039,17.226,False,-8.0,
+S165,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-6.75,-6.25,-5.75,True,0.92,17.226,False,-7.0,
+S166,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-4.5,-5.75,-5.75,-4.75,True,5.022,17.502,False,-5.75,
+S166,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-4.5,-5.75,-5.25,-4.5,True,9.803,17.502,False,-5.25,
+S167,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-4.5,-6.75,-6.75,-6.5,True,0.0,17.429,False,,
+S167,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-4.5,-6.75,-6.25,-6.25,True,0.0,17.429,False,,
+S168,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-6.75,-6.75,-6.25,True,0.0,17.236,False,,
+S168,TOI-776 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-6.75,-6.25,-6.0,True,0.671,17.236,False,-7.0,
+S173,TrES-4 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-4.0,-5.0,-5.0,-3.0,True,13.046,17.336,False,-4.25,CO2@0.01
+S173,TrES-4 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-4.0,-5.0,-4.5,-2.5,True,16.946,17.336,False,-3.75,CO2@0.01
+S173,TrES-4 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-7.0,-6.5,True,10.636,17.227,False,-7.0,CO2@0.0001
+S173,TrES-4 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-6.5,-6.0,True,17.905,17.227,True,-6.25,CO2@0.0001;OCS@1e-06
+S174,TrES-4 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-4.0,-5.75,-5.75,-4.25,True,4.484,17.193,False,-5.25,CO2@0.0001
+S174,TrES-4 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-4.0,-5.75,-5.25,-3.75,True,7.96,17.193,False,-5.0,CO2@0.0001
+S174,TrES-4 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-7.0,-6.5,True,8.955,16.965,False,-7.0,CO2@0.0001
+S174,TrES-4 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-6.5,-5.75,True,15.626,16.965,False,-6.25,CO2@0.0001;OCS@1e-06
+S175,WASP-15 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-7.25,-7.25,-7.0,True,0.0,16.908,False,,CO2@1e-06
+S175,WASP-15 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-7.25,-6.75,-6.75,True,0.0,16.908,False,,CO2@1e-06
+S175,WASP-15 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.75,-7.75,-7.25,True,1.497,17.067,False,-7.75,CO2@1e-06
+S175,WASP-15 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.75,-7.25,-7.25,True,0.929,17.067,False,-7.75,CO2@1e-06;OCS@1e-06
+S176,WASP-15 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-5.5,-7.25,-7.25,-7.25,True,0.0,17.401,False,,CO2@1e-06
+S176,WASP-15 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-5.5,-7.25,-6.75,-7.0,False,0.0,17.401,False,,CO2@1e-06
+S176,WASP-15 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.75,-7.75,-7.25,True,0.341,17.087,False,-8.0,CO2@1e-06
+S176,WASP-15 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.75,-7.25,-7.0,True,6.473,17.087,False,-7.25,CO2@1e-06
+S177,WASP-15 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.75,-7.75,-7.5,True,0.554,16.412,False,-8.0,CO2@1e-06
+S177,WASP-15 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.75,-7.25,-7.0,True,9.794,16.412,False,-7.5,CO2@1e-06
+S178,WASP-15 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-6.75,-6.75,-6.75,True,0.0,17.954,False,,CO2@1e-06
+S178,WASP-15 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-6.75,-6.25,-6.25,True,0.0,17.954,False,,CO2@1e-06
+S178,WASP-15 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.75,-7.75,-7.25,True,0.423,17.111,False,-8.0,CO2@1e-06
+S178,WASP-15 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.75,-7.25,-7.0,True,8.02,17.111,False,-7.25,CO2@1e-06
+S185,WASP-121 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-6.5,-6.5,-5.75,True,16.005,17.359,False,-6.25,CO@0.01
+S185,WASP-121 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-6.5,-6.0,-5.5,True,30.998,17.359,True,-6.0,CO@0.01;CO@0.0001
+S185,WASP-121 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.0,-7.0,-6.5,True,19.475,16.324,True,-7.0,CO@0.01;H2S@0.0001
+S185,WASP-121 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.0,-7.0,-6.5,-6.25,True,54.189,16.324,True,-6.5,CO@0.01;H2S@0.01;C2H2@0.0001
+S186,WASP-121 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-6.5,-6.5,-5.75,True,10.772,17.38,False,-6.25,CO@0.01
+S186,WASP-121 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-6.5,-6.0,-5.25,True,24.831,17.38,True,-6.0,CO@0.01
+S186,WASP-121 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-7.0,-6.5,True,21.66,17.212,True,-7.0,CO@0.01
+S186,WASP-121 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-6.5,-6.0,True,26.685,17.212,True,-6.5,CO@0.01;H2S@0.01;C2H2@1e-06
+S187,WASP-121 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-5.5,-6.5,-6.5,-5.75,True,3.21,17.257,False,-6.5,CO@0.01
+S187,WASP-121 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-5.5,-6.5,-6.0,-5.5,True,8.336,17.257,False,-6.25,CO@0.01
+S187,WASP-121 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-7.0,-6.5,True,10.693,16.298,False,-7.0,CO@0.01
+S187,WASP-121 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-6.5,-6.0,True,23.116,16.298,True,-6.5,CO@0.01;H2S@0.0001
+S188,WASP-121 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-6.5,-6.5,-6.0,True,2.247,17.362,False,-6.75,CO@0.01
+S188,WASP-121 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-6.5,-6.0,-5.5,True,6.78,17.362,False,-6.25,CO@0.01
+S188,WASP-121 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-7.0,-6.5,True,7.957,16.739,False,-7.0,CO@0.01
+S188,WASP-121 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.0,-6.5,-6.0,True,31.141,16.739,True,-6.5,CO@0.01
+S201,TRAPPIST-1 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,,-3.0,-3.0,-1.75,True,4.957,17.653,False,-3.0,
+S201,TRAPPIST-1 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,,-3.0,-2.5,-1.5,True,6.723,17.653,False,-2.75,
+S202,TRAPPIST-1 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-1.0,-2.75,-2.75,-1.25,True,7.71,17.698,False,-2.75,
+S202,TRAPPIST-1 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-1.0,-2.75,-2.25,,True,10.305,17.698,False,-2.25,
+S203,WASP-94 A b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-7.0,-7.0,-6.5,True,3.947,17.417,False,-7.0,CO2@0.0001
+S203,WASP-94 A b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-7.0,-6.5,-6.25,True,7.126,17.417,False,-6.75,CO2@1e-06;CO@0.0001
+S203,WASP-94 A b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.0,-8.0,-7.75,True,3.549,17.808,False,-8.0,CO2@0.0001
+S203,WASP-94 A b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.0,-7.5,-7.25,True,7.775,17.808,False,-7.5,CO2@0.0001;OCS@1e-06
+S204,WASP-94 A b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-7.0,-7.0,-6.5,True,4.53,16.993,False,-7.0,CO2@0.0001
+S204,WASP-94 A b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-7.0,-6.5,-6.0,True,15.019,16.993,False,-6.5,CO2@0.0001
+S204,WASP-94 A b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.5,-8.5,-8.25,True,0.0,16.017,False,,CO2@0.0001
+S204,WASP-94 A b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.5,-8.0,-8.0,True,0.0,16.017,False,,CO2@0.0001
+S205,WASP-94 A b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.25,-8.25,-8.0,True,0.145,17.6,False,-8.75,CO2@0.0001
+S205,WASP-94 A b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.25,-7.75,-7.75,True,2.019,17.6,False,-8.25,CO2@0.0001;C2H2@0.01
+S206,WASP-94 A b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.25,-7.25,-7.0,True,0.484,17.308,False,-7.75,CO2@0.0001
+S206,WASP-94 A b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.5,-7.25,-6.75,-6.5,True,5.635,17.308,False,-7.0,CO2@0.0001
+S206,WASP-94 A b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.5,-8.5,-8.5,True,0.0,16.922,False,,CO2@0.0001
+S206,WASP-94 A b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.5,-8.0,-8.25,False,0.0,16.922,False,,CO2@0.0001
+S207,V1298 Tau b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-6.25,-6.25,-5.25,True,39.432,17.662,True,-5.75,CO2@0.0001;SO2@0.01;SO2@0.0001;CH4@0.0001;SO2@1e-06;CH4@1e-06;CH4@0.01;CO@0.01
+S207,V1298 Tau b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-6.25,-5.75,-5.0,True,58.756,17.662,True,-5.5,CO2@0.0001;CH4@1e-06;CH4@0.01;SO2@0.01;SO2@0.0001;SO2@1e-06;CH4@0.0001
+S207,V1298 Tau b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.25,-8.25,-7.75,True,2.919,16.944,False,-8.5,CO2@1e-06;C2H2@0.01;CH4@1e-06;CH4@0.01;SO2@0.01;SO2@0.0001;OCS@0.01;CH4@0.0001;CO2@0.01;SO2@1e-06;CO@0.01
+S207,V1298 Tau b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.25,-7.75,-7.5,True,14.268,16.944,False,-8.0,CO2@1e-06;OCS@0.0001;CO2@0.01;SO2@0.01;SO2@0.0001;CH4@0.0001;HCN@0.0001;CH4@0.01
+S216,TRAPPIST-1 e,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,,-1.75,-1.75,,True,3.075,13.285,False,-2.25,
+S216,TRAPPIST-1 e,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,,-1.75,-1.25,,True,3.847,13.285,False,-2.0,
+S217,TRAPPIST-1 e,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,,-2.75,-2.75,-1.5,True,0.976,15.71,False,-3.75,CH4@0.01
+S217,TRAPPIST-1 e,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,,-2.75,-2.25,-1.25,True,1.535,15.71,False,-3.25,CH4@0.01
+S218,TRAPPIST-1 e,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,,-2.0,-2.0,,True,2.828,14.463,False,-2.75,
+S218,TRAPPIST-1 e,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,,-2.0,-1.5,,True,3.59,14.463,False,-2.25,
+S221,WASP-127 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-8.0,-8.0,-7.75,True,0.0,16.739,False,-10.25,CO2@1e-06
+S221,WASP-127 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-8.0,-7.5,-7.25,True,2.729,16.739,False,-7.75,CO2@0.0001
+S222,HAT-P-26 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.5,-6.75,-6.75,-6.25,True,0.0,17.416,False,,CO2@1e-06
+S222,HAT-P-26 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.5,-6.75,-6.25,-6.0,True,0.887,17.416,False,-6.75,CO2@1e-06
+S222,HAT-P-26 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-8.25,-8.25,-8.0,True,0.0,16.869,False,,CO2@1e-06
+S222,HAT-P-26 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-8.25,-7.75,-7.75,True,0.148,16.869,False,-8.5,CO2@1e-06
+S223,HAT-P-26 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-8.0,-8.0,-8.0,True,0.0,17.758,False,,CO2@1e-06;SO2@1e-06;SO2@0.0001
+S223,HAT-P-26 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-8.0,-7.5,-7.5,True,1.089,17.758,False,-8.0,CO2@1e-06;SO2@1e-06;SO2@0.0001
+S227,KELT-7 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.25,-6.25,-5.5,True,2.255,17.443,False,-6.25,CO2@1e-06
+S227,KELT-7 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.25,-5.75,-5.0,True,5.446,17.443,False,-5.75,CO2@1e-06
+S227,KELT-7 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.0,-7.0,-6.75,True,3.188,17.635,False,-7.25,HCN@0.01;HCN@0.0001
+S227,KELT-7 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.0,-6.5,-6.0,True,6.437,17.635,False,-6.5,HCN@0.01;HCN@0.0001;OCS@1e-06
+S228,KELT-7 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-5.75,-5.75,-4.5,True,14.995,17.359,False,-5.25,
+S228,KELT-7 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-5.75,-5.25,-4.0,True,24.787,17.359,True,-4.75,
+S228,KELT-7 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-7.25,-7.0,True,0.821,17.001,False,-7.5,
+S228,KELT-7 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-6.75,-6.5,True,9.078,17.001,False,-7.0,
+S229,KELT-7 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-6.5,-6.5,-5.75,True,0.455,17.555,False,-7.0,
+S229,KELT-7 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-6.5,-6.0,-5.25,True,2.14,17.555,False,-6.25,
+S229,KELT-7 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.0,-7.0,-6.5,True,12.105,17.603,False,-7.0,CO2@1e-06
+S229,KELT-7 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.0,-6.5,-6.0,True,9.517,17.603,False,-6.5,HCN@0.01;HCN@0.0001;OCS@1e-06
+S230,KELT-7 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.0,-6.0,-5.0,True,6.75,16.969,False,-5.75,
+S230,KELT-7 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.0,-5.5,-4.5,True,14.063,16.969,False,-5.25,
+S230,KELT-7 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-7.25,-6.75,True,2.54,16.755,False,-7.25,
+S230,KELT-7 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-6.75,-6.5,True,14.495,16.755,False,-6.75,
+S231,TOI-421 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.0,-3.0,-3.0,-1.5,True,9.245,16.976,False,-2.75,
+S231,TOI-421 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.0,-3.0,-2.5,-1.25,True,12.647,16.976,False,-2.25,
+S232,TOI-421 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-7.0,-7.0,-6.75,True,0.0,17.288,False,,
+S232,TOI-421 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-5.0,-7.0,-6.5,-6.25,True,0.022,17.288,False,-7.75,
+S233,TOI-421 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.0,-3.0,-3.0,-1.5,True,8.544,17.119,False,-2.75,
+S233,TOI-421 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-2.0,-3.0,-2.5,-1.25,True,11.8,17.119,False,-2.25,
+S234,TOI-270 d,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.5,-5.25,-5.25,-4.25,True,0.0,17.083,False,,CH4@0.0001
+S234,TOI-270 d,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.5,-5.25,-4.75,-3.75,True,0.637,17.083,False,-4.75,CH4@0.0001
+S235,TOI-270 d,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-6.25,-6.25,-5.5,True,1.88,17.447,False,-6.25,CO2@0.0001
+S235,TOI-270 d,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-6.25,-5.75,-5.0,True,4.408,17.447,False,-6.0,CO2@0.01
+S235,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-7.5,-7.5,-7.0,True,1.307,17.153,False,-7.75,CO2@0.0001
+S235,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-7.5,-7.0,-6.75,True,3.648,17.153,False,-7.5,CO2@0.0001
+S238,HD 80606 b,NF3,eclipse,Near Infrared Spectrograph (NIRSpec) - G395H,,-4.75,-4.75,,True,3.048,17.25,False,-4.75,
+S238,HD 80606 b,NF3,eclipse,Near Infrared Spectrograph (NIRSpec) - G395H,,-4.75,-4.25,,True,6.396,17.25,False,-4.25,
+S238,HD 80606 b,NO2,eclipse,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-5.25,-5.25,-4.75,True,3.444,17.211,False,-5.25,
+S238,HD 80606 b,NO2,eclipse,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-5.25,-4.75,-3.0,True,8.501,17.211,False,-4.25,C2H2@0.01
+S244,HAT-P-12 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-7.25,-7.25,-7.0,True,0.137,17.167,False,-8.0,CO2@1e-06
+S244,HAT-P-12 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-7.25,-6.75,-6.5,True,2.615,17.167,False,-7.25,CO2@1e-06
+S244,HAT-P-12 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.25,-8.25,-7.75,True,0.237,17.254,False,-8.75,CO2@1e-06
+S244,HAT-P-12 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.25,-7.75,-7.5,True,3.2,17.254,False,-8.0,CO2@0.0001
+S245,HAT-P-12 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-6.75,-6.75,-6.0,True,4.83,17.148,False,-6.75,CO2@1e-06
+S245,HAT-P-12 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec),-6.0,-6.75,-6.25,-5.75,True,12.156,17.148,False,-6.25,CO2@1e-06
+S245,HAT-P-12 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.5,-8.5,-8.5,True,0.0,16.677,False,,CO2@1e-06
+S245,HAT-P-12 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-7.5,-8.5,-8.0,-8.25,False,0.0,16.677,False,,CO2@0.0001
+S253,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-4.0,-4.0,-2.0,True,1.921,16.302,False,-4.5,
+S253,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-4.0,-3.5,-1.5,True,2.82,16.302,False,-4.0,
+S254,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,,-4.5,-4.5,-3.25,True,0.0,14.614,False,,
+S254,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,,-4.5,-4.0,-2.75,True,0.0,14.614,False,,
+S255,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,,-3.5,-3.5,,True,4.355,16.191,False,-3.0,
+S255,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,,-3.5,-3.0,,True,5.582,16.191,False,-2.5,
+S257,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-3.5,-3.5,-1.0,True,4.958,16.448,False,-3.25,
+S257,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-3.5,-3.0,,True,6.355,16.448,False,-2.75,
+S258,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,,-4.25,-4.25,-2.75,True,0.001,14.107,False,-7.75,
+S258,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,,-4.25,-3.75,-2.0,True,0.055,14.107,False,-5.5,
+S261,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-3.5,-3.5,-1.0,True,4.471,16.388,False,-3.25,
+S261,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-3.5,-3.0,,True,5.71,16.388,False,-3.0,
+S262,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,,-4.5,-4.5,-3.5,True,0.0,13.717,False,,
+S262,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,,-4.5,-4.0,-3.25,True,0.0,13.717,False,,
+S263,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,,-3.25,-3.25,,True,5.776,16.363,False,-2.75,
+S263,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,,-3.25,-2.75,,True,7.151,16.363,False,-2.25,
+S264,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-3.0,-5.0,-5.0,-3.75,True,2.257,18.031,False,-5.25,
+S264,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-3.0,-5.0,-4.5,-3.25,True,4.801,18.031,False,-4.5,
+S265,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-2.5,-5.0,-5.0,-3.25,True,2.723,17.963,False,-5.0,
+S265,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-2.5,-5.0,-4.5,-2.25,True,5.599,17.963,False,-4.0,
+S266,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-2.5,-4.75,-4.75,-3.5,True,4.678,18.351,False,-4.75,
+S266,GJ 1132 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec),-2.5,-4.75,-4.25,-2.75,True,7.452,18.351,False,-4.25,
+S267,GJ 3090 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.5,-4.75,-4.75,-4.25,True,0.165,17.319,False,-5.5,
+S267,GJ 3090 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.5,-4.75,-4.25,-4.0,True,1.496,17.319,False,-4.75,
+S268,GJ 3090 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-5.0,-5.0,-4.5,True,0.422,17.18,False,-5.5,
+S268,GJ 3090 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-5.0,-4.5,-4.25,True,3.416,17.18,False,-4.75,
+S269,GJ 3090 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-6.0,-6.0,-5.5,True,1.008,17.413,False,-6.5,
+S269,GJ 3090 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-6.0,-5.5,-5.0,True,2.601,17.413,False,-6.0,
+S269,GJ 3090 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-6.75,-6.75,-6.0,True,6.161,17.044,False,-6.5,
+S269,GJ 3090 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-6.75,-6.25,-5.75,True,15.284,17.044,False,-6.25,
+S270,GJ 3090 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-5.75,-5.75,-4.75,True,3.515,17.262,False,-5.75,
+S270,GJ 3090 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-5.75,-5.25,-4.25,True,6.93,17.262,False,-5.25,
+S270,GJ 3090 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.75,-7.75,-7.5,True,0.0,17.439,False,,
+S270,GJ 3090 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.75,-7.25,-7.25,True,0.001,17.439,False,-9.25,
+S271,GJ 3090 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.0,-5.25,-5.25,-5.0,True,0.0,17.424,False,,
+S271,GJ 3090 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.0,-5.25,-4.75,-4.75,True,0.0,17.424,False,,
+S272,GJ 3090 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-5.0,-5.0,-4.5,True,0.296,17.215,False,-5.5,
+S272,GJ 3090 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-5.0,-4.5,-4.0,True,3.33,17.215,False,-4.75,
+S273,GJ 3090 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-3.5,-6.0,-6.0,-5.25,True,0.087,17.61,False,-7.0,
+S273,GJ 3090 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-3.5,-6.0,-5.5,-5.0,True,0.592,17.61,False,-6.5,
+S273,GJ 3090 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.5,-6.5,-6.5,-5.75,True,8.505,17.545,False,-6.25,
+S273,GJ 3090 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.5,-6.5,-6.0,-5.5,True,8.793,17.545,False,-6.25,OCS@0.0001
+S274,GJ 3090 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.5,-5.5,-4.25,True,4.794,16.841,False,-5.5,
+S274,GJ 3090 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.5,-5.0,-3.75,True,8.557,16.841,False,-5.0,
+S274,GJ 3090 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-7.25,-6.75,True,1.061,16.762,False,-7.5,
+S274,GJ 3090 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-6.75,-6.25,True,6.767,16.762,False,-6.75,
+S275,HAT-P-14 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),,-1.5,-1.5,,True,0.0,9.395,False,,
+S275,HAT-P-14 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),,-1.5,-1.0,,True,0.12,9.395,False,-3.0,
+S276,HAT-P-14 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-5.5,-5.5,-3.5,True,0.93,18.218,False,-5.5,
+S276,HAT-P-14 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-5.5,-5.0,-2.75,True,2.359,18.218,False,-5.0,
+S277,TOI-1685 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-5.25,-5.25,-5.0,True,0.0,13.543,False,,
+S277,TOI-1685 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-5.25,-4.75,-4.75,True,0.0,13.543,False,,
+S278,TOI-1685 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-5.0,-5.0,-4.75,True,0.0,12.962,False,,
+S278,TOI-1685 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-5.0,-4.5,-4.5,True,0.0,12.962,False,,
+S279,TOI-1685 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-5.0,-5.0,-4.5,True,0.0,12.026,False,,
+S279,TOI-1685 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-5.0,-4.5,-4.25,True,0.0,12.026,False,,
+S280,LTT 3780 c,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-1.0,-4.0,-4.0,-3.0,True,0.0,17.019,False,,CH4@0.01
+S280,LTT 3780 c,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-1.0,-4.0,-3.5,-2.5,True,0.079,17.019,False,-4.75,CH4@0.01
+S281,LTT 3780 c,CF4,transmission,Mid-Infrared Instrument (MIRI),,-4.5,-4.5,,True,5.278,16.932,False,-3.5,
+S281,LTT 3780 c,CF4,transmission,Mid-Infrared Instrument (MIRI),,-4.5,-4.0,,True,6.131,16.932,False,-3.0,
+S281,LTT 3780 c,CFC11,transmission,Mid-Infrared Instrument (MIRI),-2.5,-6.0,-6.0,-6.75,False,0.0,17.327,False,,CO2@1e-06
+S281,LTT 3780 c,CFC11,transmission,Mid-Infrared Instrument (MIRI),-2.5,-6.0,-5.5,-6.25,False,0.0,17.327,False,,CO2@1e-06
+S281,LTT 3780 c,CFC12,transmission,Mid-Infrared Instrument (MIRI),-4.0,-7.75,-7.75,-7.25,True,0.0,17.78,False,,
+S281,LTT 3780 c,CFC12,transmission,Mid-Infrared Instrument (MIRI),-4.0,-7.75,-7.25,-7.0,True,0.0,17.78,False,,
+S281,LTT 3780 c,NF3,transmission,Mid-Infrared Instrument (MIRI),,-2.0,-2.0,,True,7.571,17.198,False,-1.75,H2O@0.01
+S281,LTT 3780 c,NF3,transmission,Mid-Infrared Instrument (MIRI),,-2.0,-1.5,,True,8.241,17.198,False,-1.25,H2O@0.01
+S281,LTT 3780 c,NO2,transmission,Mid-Infrared Instrument (MIRI),,-7.0,-7.0,-6.5,True,0.0,18.593,False,,
+S281,LTT 3780 c,NO2,transmission,Mid-Infrared Instrument (MIRI),,-7.0,-6.5,-6.25,True,0.0,18.593,False,,
+S282,LTT 3780 c,CF4,transmission,Mid-Infrared Instrument (MIRI),-2.0,-5.0,-5.0,,True,2.173,17.372,False,-5.0,H2S@1e-06
+S282,LTT 3780 c,CF4,transmission,Mid-Infrared Instrument (MIRI),-2.0,-5.0,-4.5,,True,2.627,17.372,False,-4.5,H2S@1e-06
+S282,LTT 3780 c,CFC11,transmission,Mid-Infrared Instrument (MIRI),-3.5,-6.75,-6.75,-5.25,True,0.591,17.182,False,-7.25,
+S282,LTT 3780 c,CFC11,transmission,Mid-Infrared Instrument (MIRI),-3.5,-6.75,-6.25,-5.0,True,1.393,17.182,False,-6.75,
+S282,LTT 3780 c,CFC12,transmission,Mid-Infrared Instrument (MIRI),-4.5,-7.75,-7.75,-7.25,True,0.0,17.502,False,,
+S282,LTT 3780 c,CFC12,transmission,Mid-Infrared Instrument (MIRI),-4.5,-7.75,-7.25,-7.0,True,0.053,17.502,False,-8.75,
+S282,LTT 3780 c,NF3,transmission,Mid-Infrared Instrument (MIRI),-1.5,-2.75,-2.75,,True,6.598,17.322,False,-2.5,H2O@0.01
+S282,LTT 3780 c,NF3,transmission,Mid-Infrared Instrument (MIRI),-1.5,-2.75,-2.25,,True,7.597,17.322,False,-2.0,H2O@0.01
+S282,LTT 3780 c,NO2,transmission,Mid-Infrared Instrument (MIRI),-3.0,-7.25,-7.25,-7.0,True,0.0,18.388,False,,
+S282,LTT 3780 c,NO2,transmission,Mid-Infrared Instrument (MIRI),-3.0,-7.25,-6.75,-6.75,True,0.0,18.388,False,,
+S282,LTT 3780 c,SF6,transmission,Mid-Infrared Instrument (MIRI),,-3.5,-3.5,,True,5.347,15.368,False,-2.75,
+S282,LTT 3780 c,SF6,transmission,Mid-Infrared Instrument (MIRI),,-3.5,-3.0,,True,5.836,15.368,False,-2.5,
+S283,LTT 3780 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.75,-6.75,-5.75,True,0.028,17.391,False,-7.5,
+S283,LTT 3780 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.75,-6.25,-5.25,True,1.543,17.391,False,-6.25,
+S284,LTT 3780 c,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-1.0,-5.75,-5.75,-5.0,True,0.0,17.573,False,,
+S284,LTT 3780 c,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-1.0,-5.75,-5.25,-4.75,True,0.008,17.573,False,-7.5,
+S284,LTT 3780 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-2.0,-3.5,-3.5,-2.5,True,8.172,17.762,False,-3.5,
+S284,LTT 3780 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-2.0,-3.5,-3.0,-1.5,True,11.51,17.762,False,-3.0,
+S285,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-6.25,-6.25,-5.25,True,12.55,17.083,False,-6.0,CH4@0.0001
+S285,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-6.25,-5.75,-4.75,True,17.774,17.083,True,-5.5,CH4@0.0001
+S286,TOI-270 d,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.75,-5.75,-4.5,True,3.297,17.114,False,-5.75,
+S286,TOI-270 d,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.75,-5.25,-4.0,True,6.598,17.114,False,-5.25,
+S286,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-7.5,-7.5,-7.0,True,0.265,17.514,False,-8.0,
+S286,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-7.5,-7.0,-6.5,True,2.359,17.514,False,-7.25,
+S287,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-6.25,-6.25,-5.75,True,7.267,17.099,False,-6.25,NH3@0.0001;H2S@0.0001
+S287,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-6.25,-5.75,-5.25,True,13.11,17.099,False,-5.75,NH3@0.0001;H2S@0.0001
+S288,TOI-270 d,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.5,-5.5,-4.0,True,8.664,17.37,False,-5.0,
+S288,TOI-270 d,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.5,-5.0,-3.5,True,14.402,17.37,False,-4.75,
+S288,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-7.75,-7.75,-7.25,True,0.0,17.472,False,,
+S288,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-7.75,-7.25,-7.0,True,0.598,17.472,False,-8.0,
+S289,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-6.5,-6.5,-5.75,True,6.901,17.799,False,-6.25,CH4@0.0001
+S289,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-6.5,-6.0,-5.5,True,10.222,17.799,False,-6.0,CH4@0.0001;NH3@0.01
+S290,TOI-270 d,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.25,-5.25,-3.75,True,10.118,17.672,False,-4.75,
+S290,TOI-270 d,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.25,-4.75,-3.25,True,15.685,17.672,False,-4.25,
+S290,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-7.75,-7.75,-7.25,True,0.0,17.26,False,,
+S290,TOI-270 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.0,-7.75,-7.25,-7.0,True,0.241,17.26,False,-8.0,
+S291,WASP-80 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-1.0,-4.25,-4.25,-4.0,True,0.001,17.072,False,-6.25,
+S291,WASP-80 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-1.0,-4.25,-3.75,-3.5,True,0.292,17.072,False,-4.75,
+S292,WASP-166 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-7.0,-8.0,-8.0,-7.75,True,0.0,17.294,False,,CO2@0.01
+S292,WASP-166 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-7.0,-8.0,-7.5,-7.5,True,0.049,17.294,False,-8.5,CO2@0.01
+S293,WASP-166 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.5,-4.5,-4.5,-3.75,True,33.224,16.899,True,-4.25,H2O@0.0001
+S293,WASP-166 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.5,-4.5,-4.0,-3.5,True,48.455,16.899,True,-4.0,H2O@0.01;HCN@1e-06
+S294,WASP-166 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-4.5,-4.5,-3.75,True,30.396,17.137,True,-4.25,H2O@0.0001
+S294,WASP-166 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-4.5,-4.0,-3.5,True,41.4,17.137,True,-4.0,H2O@0.0001;H2S@1e-06;H2S@0.0001
+S295,WASP-166 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-5.5,-6.0,-6.0,-5.25,True,11.301,17.206,False,-5.75,CO2@1e-06;SO2@1e-06
+S295,WASP-166 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-5.5,-6.0,-5.5,-4.75,True,20.892,17.206,True,-5.25,CO2@1e-06;SO2@1e-06
+S295,WASP-166 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-7.0,-8.0,-8.0,-7.75,True,0.0,17.55,False,,CO2@1e-06
+S295,WASP-166 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-7.0,-8.0,-7.5,-7.5,True,0.129,17.55,False,-8.5,CO2@1e-06
+S296,Kepler-51 d,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-7.0,-8.0,-8.0,-7.75,True,0.0,17.558,False,,CO2@0.0001
+S296,Kepler-51 d,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-7.0,-8.0,-7.5,-7.25,True,1.636,17.558,False,-7.75,CO2@0.0001
+S296,Kepler-51 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-7.5,-8.0,-8.0,-7.25,True,7.969,17.294,False,-7.75,CO2@0.0001
+S296,Kepler-51 d,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-7.5,-8.0,-7.5,-7.0,True,22.606,17.294,True,-7.25,CO2@0.0001
+S297,LP 791-18 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.5,-6.25,-6.25,-5.5,True,4.837,16.81,False,-6.25,
+S297,LP 791-18 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.5,-6.25,-5.75,-5.0,True,9.824,16.81,False,-5.75,
+S298,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-3.5,-4.5,-4.5,-2.0,True,21.374,16.95,True,-3.5,H2O@0.0001;C2H2@0.01;C2H2@0.0001;OCS@0.01;CH4@0.01;CH4@0.0001
+S298,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-3.5,-4.5,-4.0,-1.75,True,21.689,16.95,True,-3.25,H2O@0.0001;C2H2@0.01;C2H2@0.0001;OCS@0.01;CH4@0.01;CH4@0.0001;CO@0.0001;SO2@0.0001
+S298,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.5,-7.0,-7.0,-6.5,True,0.0,17.258,False,,H2O@0.0001;OCS@0.01;C2H2@0.01;C2H2@0.0001;CH4@0.01;CH4@0.0001
+S298,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.5,-7.0,-6.5,-6.0,True,0.617,17.258,False,-7.25,OCS@0.01;C2H2@0.01;C2H2@0.0001;CH4@0.01;H2O@0.0001;CH4@0.0001
+S299,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-3.5,-4.25,-4.25,-1.75,True,19.942,17.21,True,-3.25,CH4@0.01;SO2@0.0001;C2H2@0.01;C2H2@0.0001;OCS@0.01;H2O@0.0001;CH4@0.0001;OCS@0.0001
+S299,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-3.5,-4.25,-3.75,-1.25,True,25.104,17.21,True,-2.75,CH4@0.01;SO2@0.0001;C2H2@0.01;C2H2@0.0001;OCS@0.01;H2O@0.0001;CH4@0.0001;OCS@0.0001
+S299,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.5,-7.0,-7.0,-6.5,True,0.0,16.949,False,,CH4@0.01;OCS@0.01;C2H2@0.01;C2H2@0.0001;H2O@0.01;CH4@0.0001;NH3@0.01;NH3@0.0001;CH4@1e-06
+S299,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.5,-7.0,-6.5,-6.25,True,0.725,16.949,False,-7.25,OCS@0.01;CH4@0.01;C2H2@0.01;C2H2@0.0001;H2O@0.01;CH4@0.0001;NH3@0.01;NH3@0.0001;CH4@1e-06
+S300,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-2.5,-4.75,-4.75,-2.75,True,5.28,17.605,False,-4.5,H2O@0.0001;SO2@0.0001;C2H2@0.01;C2H2@0.0001;CH4@0.01;CH4@0.0001;OCS@0.01;H2S@0.01;OCS@0.0001
+S300,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-2.5,-4.75,-4.25,-2.25,True,7.71,17.605,False,-4.0,H2O@0.0001;SO2@0.0001;C2H2@0.01;C2H2@0.0001;CH4@0.01;CH4@0.0001;OCS@0.01;H2S@0.01;OCS@0.0001
+S300,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-5.75,-5.75,-4.75,True,8.724,17.822,False,-5.75,H2O@0.0001;OCS@0.01;C2H2@0.01;C2H2@0.0001;NH3@1e-06;NH3@0.01;NH3@0.0001;H2S@0.01
+S300,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-5.75,-5.25,-4.25,True,10.695,17.822,False,-5.0,OCS@0.01;H2O@0.0001;C2H2@0.01;C2H2@0.0001;H2S@0.01;CH4@0.01;CH4@0.0001
+S301,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-2.5,-4.75,-4.75,-2.25,True,7.079,17.31,False,-4.25,H2O@0.0001;SO2@0.0001;CH4@0.01;C2H2@0.01;C2H2@0.0001;CH4@0.0001
+S301,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-2.5,-4.75,-4.25,-1.75,True,9.635,17.31,False,-3.75,H2O@0.0001;SO2@0.0001;CH4@0.01;C2H2@0.01;C2H2@0.0001;CH4@0.0001
+S301,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-6.75,-6.75,-6.25,True,0.295,17.306,False,-7.5,CH4@0.01;SO2@0.0001;C2H2@0.01;C2H2@0.0001;H2O@0.0001;CH4@0.0001
+S301,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-6.75,-6.25,-6.0,True,0.368,17.306,False,-7.25,SO2@0.0001;CH4@0.01;C2H2@0.01;C2H2@0.0001;H2O@0.0001;CH4@0.0001;OCS@0.01
+S302,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-3.0,-4.5,-4.5,-1.5,True,19.017,17.368,True,-3.25,OCS@0.01;H2O@0.0001;C2H2@0.01;C2H2@0.0001
+S302,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-3.0,-4.5,-4.0,-1.0,True,23.807,17.368,True,-2.75,OCS@0.01;H2O@0.0001;C2H2@0.01;C2H2@0.0001
+S302,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-7.25,-7.25,-7.0,True,0.0,17.271,False,,OCS@0.01;H2O@0.0001;C2H2@0.01;C2H2@0.0001
+S302,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-7.25,-6.75,-6.75,True,0.0,17.271,False,,OCS@0.01;C2H2@0.01;C2H2@0.0001;H2O@0.0001
+S303,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-3.0,-3.75,-3.75,,True,25.582,16.703,True,-2.25,OCS@0.01;C2H2@0.01;C2H2@0.0001;CH4@0.01;CH4@1e-06;H2O@0.0001
+S303,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-3.0,-3.75,-3.25,,True,30.631,16.703,True,-1.75,OCS@0.01;C2H2@0.01;C2H2@0.0001;CH4@0.01;CH4@1e-06;H2O@0.0001
+S303,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-7.0,-7.0,-6.75,True,0.0,17.229,False,,OCS@0.01;C2H2@0.01;C2H2@0.0001;CH4@0.01;CH4@1e-06;H2O@0.0001
+S303,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-7.0,-6.5,-6.5,True,0.0,17.229,False,,OCS@0.01;C2H2@0.01;C2H2@0.0001;CH4@0.01;CH4@1e-06;NH3@0.01;NH3@0.0001
+S304,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-2.5,-2.75,-2.75,,True,33.902,17.188,True,-1.0,CH4@0.01;OCS@0.01;C2H2@0.01;C2H2@0.0001;H2O@0.0001;CH4@0.0001
+S304,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-2.5,-2.75,-2.25,,True,31.813,17.188,True,-1.0,CH4@0.01;OCS@0.01;C2H2@0.01;C2H2@0.0001;H2O@0.0001;CH4@0.0001;CO@0.01
+S304,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-6.0,-6.0,-5.25,True,4.523,17.989,False,-6.0,OCS@0.01;CH4@0.01;C2H2@0.01;C2H2@0.0001;H2O@0.0001;CH4@0.0001
+S304,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-6.0,-5.5,-4.75,True,10.341,17.989,False,-5.5,OCS@0.01;CH4@0.01;C2H2@0.01;C2H2@0.0001
+S305,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-2.0,-2.75,-2.75,,True,29.861,17.787,True,-1.0,CH4@0.01;OCS@0.01;C2H2@0.01;C2H2@0.0001
+S305,TOI-5205 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-2.0,-2.75,-2.25,,True,33.794,17.787,True,-1.0,CH4@0.01;OCS@0.01;C2H2@0.01;C2H2@0.0001
+S305,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-6.0,-6.0,-5.0,True,6.703,17.458,False,-6.0,CH4@0.01;OCS@0.01;C2H2@0.01;C2H2@0.0001
+S305,TOI-5205 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-6.0,-5.5,-4.75,True,12.997,17.458,False,-5.5,OCS@0.01;CH4@0.01;C2H2@0.01;C2H2@0.0001
+S307,WASP-96 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-4.75,-4.75,-4.0,True,4.096,17.071,False,-4.75,H2O@0.0001
+S307,WASP-96 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-4.75,-4.25,-3.5,True,12.517,17.071,False,-4.25,H2O@0.0001
+S308,NGTS-2 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-7.0,-7.0,-6.75,True,0.0,17.124,False,,CO2@0.0001
+S308,NGTS-2 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-7.0,-6.5,-6.5,True,0.0,17.124,False,,CO2@0.0001
+S308,NGTS-2 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-7.5,-7.5,-7.0,True,1.839,16.348,False,-7.75,CO2@0.0001
+S308,NGTS-2 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-7.5,-7.0,-7.0,True,0.336,16.348,False,-7.75,CO2@0.0001;OCS@1e-06
+S309,NGTS-2 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-7.0,-7.0,-6.5,True,0.0,17.056,False,,HCN@0.01
+S309,NGTS-2 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-7.0,-6.5,-6.5,True,0.0,17.056,False,,CO2@0.01
+S309,NGTS-2 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-7.25,-7.0,True,3.686,17.501,False,-7.5,CO2@0.01
+S309,NGTS-2 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-6.75,-6.5,True,16.923,17.501,False,-7.0,CO2@0.0001
+S310,NGTS-2 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-7.0,-7.0,-6.75,True,0.0,17.214,False,,CO2@0.0001
+S310,NGTS-2 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.5,-7.0,-6.5,-6.5,True,0.0,17.214,False,,CO2@0.0001
+S310,NGTS-2 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-7.75,-7.75,-7.25,True,0.591,17.217,False,-8.0,CO2@0.0001
+S310,NGTS-2 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-7.75,-7.25,-7.25,True,0.069,17.217,False,-8.25,CO2@0.0001;OCS@1e-06
+S311,NGTS-2 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.75,-6.75,-6.25,True,0.0,17.61,False,,HCN@0.01
+S311,NGTS-2 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.75,-6.25,-5.75,True,0.366,17.61,False,-6.75,HCN@0.01
+S311,NGTS-2 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-7.25,-7.0,True,3.48,17.257,False,-7.5,CO2@0.01
+S311,NGTS-2 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-6.75,-6.5,True,17.055,17.257,False,-7.0,CO2@0.01
+S312,TOI-1130 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.0,-4.25,-4.25,-3.5,True,1.705,17.077,False,-4.5,
+S312,TOI-1130 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-3.0,-4.25,-3.75,-3.25,True,4.233,17.077,False,-4.0,
+S314,TOI-1130 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.5,-6.5,-6.5,-6.0,True,0.051,17.631,False,-7.75,OCS@1e-06
+S314,TOI-1130 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.5,-6.5,-6.0,-5.75,True,0.801,17.631,False,-6.75,OCS@1e-06
+S315,TOI-1130 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-4.0,-4.0,-3.0,True,0.0,17.268,False,,CO2@1e-06
+S315,TOI-1130 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,,-4.0,-3.5,-2.75,True,0.292,17.268,False,-4.25,CO2@1e-06
+S316,WASP-94 A b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.5,-5.5,-5.5,-5.0,True,2.072,16.759,False,-5.5,H2O@0.0001
+S316,WASP-94 A b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.5,-5.5,-5.0,-4.75,True,10.91,16.759,False,-5.0,H2O@0.0001
+S317,TOI-199 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-1.0,-5.0,-5.0,-2.75,True,2.145,17.19,False,-5.25,
+S317,TOI-199 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-1.0,-5.0,-4.5,-2.25,True,3.153,17.19,False,-4.75,
+S317,TOI-199 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-5.5,-5.75,-5.75,-4.5,True,30.22,17.544,True,-5.25,
+S317,TOI-199 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-5.5,-5.75,-5.25,-4.25,True,28.169,17.544,True,-5.0,OCS@0.0001
+S318,TOI-199 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-4.0,-4.75,-4.75,-3.0,True,11.578,17.738,False,-4.25,NH3@0.01
+S318,TOI-199 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395M,-4.0,-4.75,-4.25,-3.0,True,9.58,17.738,False,-4.5,NH3@0.01;H2O@0.0001
+S319,LHS 3844 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-5.5,-5.5,,True,0.946,14.136,False,-5.75,
+S319,LHS 3844 b,CFC11,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-5.5,-5.0,,True,1.702,14.136,False,-5.5,
+S319,LHS 3844 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-6.0,-6.0,-4.5,True,3.457,17.557,False,-6.0,
+S319,LHS 3844 b,CFC12,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-6.0,-5.5,,True,4.878,17.557,False,-5.75,
+S319,LHS 3844 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-3.5,-3.5,,True,5.0,13.537,False,-4.0,
+S319,LHS 3844 b,NF3,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-3.5,-3.0,,True,5.0,13.537,False,-4.0,
+S319,LHS 3844 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-5.25,-5.25,-1.5,True,4.025,17.296,False,-3.0,
+S319,LHS 3844 b,NO2,eclipse,Mid-Infrared Instrument (MIRI) - LRS,,-5.25,-4.75,-2.0,True,5.459,17.296,False,-3.5,
+S320,HAT-P-30 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.75,-6.75,-6.25,True,0.0,17.514,False,,CO2@1e-06
+S320,HAT-P-30 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.75,-6.25,-5.75,True,0.412,17.514,False,-7.0,CO2@1e-06
+S320,HAT-P-30 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-7.5,-7.5,-7.0,True,2.568,17.061,False,-7.5,CO2@1e-06
+S320,HAT-P-30 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-7.5,-7.0,-7.0,True,3.286,17.061,False,-7.5,HCN@0.01;H2O@0.01
+S321,HAT-P-30 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.75,-6.75,-6.25,True,0.0,16.879,False,,C2H2@1e-06
+S321,HAT-P-30 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.75,-6.25,-5.75,True,0.344,16.879,False,-7.0,C2H2@1e-06
+S321,HAT-P-30 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-7.25,-7.0,True,0.907,16.746,False,-7.75,
+S321,HAT-P-30 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.25,-6.75,-6.75,True,4.657,16.746,False,-7.25,NH3@0.01
+S322,HAT-P-30 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.5,-6.5,-5.5,True,1.124,17.148,False,-6.5,CO2@1e-06
+S322,HAT-P-30 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.5,-6.0,-5.0,True,4.589,17.148,False,-6.0,CO2@1e-06
+S322,HAT-P-30 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-7.5,-7.5,-7.5,True,0.0,16.869,False,,CO2@1e-06;C2H2@1e-06
+S322,HAT-P-30 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-7.0,-7.5,-7.0,-7.0,True,2.215,16.869,False,-7.5,HCN@0.01;H2O@0.01
+S323,HAT-P-30 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.5,-6.5,-5.5,True,0.667,17.048,False,-6.75,C2H2@1e-06
+S323,HAT-P-30 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.5,-6.0,-5.0,True,3.82,17.048,False,-6.0,C2H2@1e-06
+S323,HAT-P-30 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.5,-7.5,-7.5,True,0.0,16.793,False,,
+S323,HAT-P-30 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-6.5,-7.5,-7.0,-7.0,True,1.616,16.793,False,-7.5,
+S330,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-5.75,-5.75,-5.0,True,6.936,17.269,False,-5.75,OCS@0.0001
+S330,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-5.75,-5.25,-4.5,True,11.487,17.269,False,-5.25,OCS@0.0001
+S331,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.25,-5.25,-3.75,True,13.96,17.331,False,-4.75,
+S331,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.25,-4.75,-3.5,True,10.047,17.331,False,-4.75,OCS@0.0001
+S332,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.25,-5.25,-3.75,True,14.076,17.349,False,-5.0,
+S332,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-4.0,-5.25,-4.75,-3.5,True,18.103,17.349,True,-4.5,
+S333,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.0,-6.0,-5.0,True,6.618,17.079,False,-6.0,
+S333,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.0,-5.5,-4.5,True,11.582,17.079,False,-5.5,
+S334,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.0,-6.0,-5.0,True,6.396,17.006,False,-5.75,
+S334,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-6.0,-5.5,-4.5,True,11.076,17.006,False,-5.5,
+S335,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-5.75,-5.75,-4.75,True,15.712,17.212,False,-5.5,
+S335,HD 15337 c,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - G395H,-5.0,-5.75,-5.25,-4.5,True,14.313,17.212,False,-5.25,OCS@0.0001
+S336,WASP-121 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-5.0,-5.0,-4.75,True,0.0,16.912,False,,H2O@0.0001;CO@0.0001
+S336,WASP-121 b,NO2,eclipse,Near Infrared Imager and Slitless Spectrograph (NIRISS),-4.0,-5.0,-4.5,-4.5,True,0.537,16.912,False,-5.0,H2O@0.0001;CO@0.0001
+S337,HAT-P-12 b,CF4,transmission,Mid-Infrared Instrument (MIRI),-8.0,-9.25,-9.25,-8.75,True,0.308,17.247,False,-9.75,
+S337,HAT-P-12 b,CF4,transmission,Mid-Infrared Instrument (MIRI),-8.0,-9.25,-8.75,-8.75,True,0.098,17.247,False,-10.0,C2H2@0.0001
+S337,HAT-P-12 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-7.5,-8.75,-8.75,-8.25,True,0.162,17.289,False,-9.5,
+S337,HAT-P-12 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-7.5,-8.75,-8.25,-8.0,True,2.41,17.289,False,-8.5,
+S337,HAT-P-12 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-8.0,-9.0,-9.0,-8.75,True,0.045,16.99,False,-10.0,
+S337,HAT-P-12 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-8.0,-9.0,-8.5,-8.25,True,2.639,16.99,False,-9.0,
+S337,HAT-P-12 b,NF3,transmission,Mid-Infrared Instrument (MIRI),-7.0,-8.25,-8.25,-7.25,True,2.334,18.212,False,-8.25,
+S337,HAT-P-12 b,NF3,transmission,Mid-Infrared Instrument (MIRI),-7.0,-8.25,-7.75,-7.0,True,6.029,18.212,False,-7.5,
+S337,HAT-P-12 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-7.5,-9.0,-9.0,-9.0,True,0.0,17.639,False,,
+S337,HAT-P-12 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-7.5,-9.0,-8.5,-8.75,False,0.0,17.639,False,,
+S337,HAT-P-12 b,SF6,transmission,Mid-Infrared Instrument (MIRI),-7.5,-8.25,-8.25,-7.0,True,8.636,17.309,False,-7.75,
+S337,HAT-P-12 b,SF6,transmission,Mid-Infrared Instrument (MIRI),-7.5,-8.25,-7.75,-6.5,True,12.661,17.309,False,-7.25,
+S338,HAT-P-12 b,CF4,transmission,Mid-Infrared Instrument (MIRI),-8.0,-9.0,-9.0,-8.5,True,2.049,17.427,False,-9.25,CO2@0.01
+S338,HAT-P-12 b,CF4,transmission,Mid-Infrared Instrument (MIRI),-8.0,-9.0,-8.5,-8.25,True,0.703,17.427,False,-9.25,CH4@1e-06
+S338,HAT-P-12 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-7.5,-8.75,-8.75,-8.5,True,0.0,17.348,False,,
+S338,HAT-P-12 b,CFC11,transmission,Mid-Infrared Instrument (MIRI),-7.5,-8.75,-8.25,-8.0,True,0.183,17.348,False,-9.25,
+S338,HAT-P-12 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-7.5,-8.75,-8.75,-8.25,True,0.425,17.107,False,-9.25,
+S338,HAT-P-12 b,CFC12,transmission,Mid-Infrared Instrument (MIRI),-7.5,-8.75,-8.25,-8.0,True,5.223,17.107,False,-8.5,CO2@0.01
+S338,HAT-P-12 b,NF3,transmission,Mid-Infrared Instrument (MIRI),-6.5,-7.5,-7.5,-6.75,True,5.29,17.771,False,-7.5,
+S338,HAT-P-12 b,NF3,transmission,Mid-Infrared Instrument (MIRI),-6.5,-7.5,-7.0,-6.5,True,9.505,17.771,False,-7.0,
+S338,HAT-P-12 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-7.5,-9.0,-9.0,-8.75,True,0.0,17.244,False,,
+S338,HAT-P-12 b,NO2,transmission,Mid-Infrared Instrument (MIRI),-7.5,-9.0,-8.5,-8.25,True,0.379,17.244,False,-9.25,
+S338,HAT-P-12 b,SF6,transmission,Mid-Infrared Instrument (MIRI),-6.5,-7.75,-7.75,-6.25,True,7.313,17.569,False,-7.5,CO2@0.01
+S338,HAT-P-12 b,SF6,transmission,Mid-Infrared Instrument (MIRI),-6.5,-7.75,-7.25,-5.75,True,10.209,17.569,False,-7.0,CO2@0.01
+S339,HAT-P-12 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.0,-6.0,-6.0,-5.75,True,0.024,16.613,False,-7.0,H2O@0.0001
+S339,HAT-P-12 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.0,-6.0,-5.5,-5.25,True,3.53,16.613,False,-5.75,H2O@0.0001
+S340,TOI-3235 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-3.0,-4.75,-4.75,-2.25,True,9.365,17.692,False,-4.0,
+S340,TOI-3235 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-3.0,-4.75,-4.25,-1.75,True,12.28,17.692,False,-3.5,
+S340,TOI-3235 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-6.0,-6.0,-4.75,True,9.299,17.685,False,-5.75,
+S340,TOI-3235 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-6.0,-5.5,-4.5,True,10.338,17.685,False,-5.5,CH4@1e-06
+S347,HATS-6 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,,-4.25,-4.25,-1.5,True,2.413,17.393,False,-4.5,H2S@0.01;H2O@0.0001;HCN@0.01;OCS@0.01;OCS@0.0001;CO2@0.01;HCN@0.0001;CO2@0.0001;HCN@1e-06;NH3@1e-06;OCS@1e-06;H2O@1e-06;C2H2@0.0001;C2H2@1e-06;NH3@0.0001;NH3@0.01
+S347,HATS-6 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,,-4.25,-3.75,,True,3.351,17.393,False,-4.0,H2S@0.01;H2O@0.0001;HCN@0.01;OCS@0.01;OCS@0.0001;CO2@0.01;HCN@0.0001;CO2@0.0001;NH3@1e-06;HCN@1e-06;H2O@1e-06;OCS@1e-06;C2H2@0.0001;C2H2@1e-06;NH3@0.0001;NH3@0.01
+S347,HATS-6 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-4.0,-5.25,-5.25,-4.25,True,5.916,17.733,False,-5.5,H2S@0.01;OCS@0.01;HCN@0.01;H2O@0.01;CO2@0.01;OCS@0.0001;HCN@0.0001;CO2@0.0001;OCS@1e-06;HCN@1e-06;NH3@1e-06
+S347,HATS-6 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-4.0,-5.25,-4.75,-4.0,True,8.29,17.733,False,-5.0,H2S@0.01;OCS@0.01;HCN@0.01;H2O@0.01;CO2@0.01;OCS@0.0001;HCN@0.0001;CO2@0.0001;OCS@1e-06;HCN@1e-06;H2O@1e-06
+S348,HATS-6 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-1.5,-5.75,-5.75,-4.25,True,0.107,17.221,False,-7.0,H2S@0.01;H2O@0.01;CH4@0.01;CO2@0.01;CO2@0.0001;OCS@0.01;OCS@0.0001;HCN@0.01;CH4@0.0001;CH4@1e-06;SO2@0.01
+S348,HATS-6 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-1.5,-5.75,-5.25,-4.0,True,0.504,17.221,False,-6.25,H2S@0.01;H2O@0.01;CH4@0.01;CO2@0.01;CO2@0.0001;OCS@0.01;OCS@0.0001;HCN@0.01;CH4@0.0001;CH4@1e-06;SO2@0.01
+S348,HATS-6 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-4.5,-6.0,-6.0,-4.75,True,5.56,17.907,False,-5.75,H2S@0.01;H2O@0.01;OCS@0.01;CH4@0.01;CO2@0.01;CO2@0.0001;HCN@0.01;CH4@0.0001;CH4@1e-06;OCS@0.0001
+S348,HATS-6 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-4.5,-6.0,-5.5,-4.5,True,9.197,17.907,False,-5.5,H2S@0.01;H2O@0.01;OCS@0.01;C2H2@1e-06;CH4@0.01;CO2@0.01;CO2@0.0001;CH4@0.0001;CH4@1e-06;OCS@0.0001;SO2@0.01;HCN@0.01;HCN@0.0001
+S349,HATS-6 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-6.5,-6.5,-5.5,True,3.289,17.467,False,-6.5,SO2@0.01;H2O@0.0001;H2S@0.01;C2H2@0.01
+S349,HATS-6 b,NF3,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-5.0,-6.5,-6.0,-5.0,True,7.736,17.467,False,-6.0,SO2@0.01;H2O@0.0001;H2S@0.01;C2H2@0.01
+S349,HATS-6 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-6.5,-7.75,-7.75,-7.75,True,0.0,16.691,False,,SO2@0.01;H2O@0.01;C2H2@0.01;H2S@0.01
+S349,HATS-6 b,NO2,transmission,Near Infrared Spectrograph (NIRSpec) - PRISM,-6.5,-7.75,-7.25,-7.25,True,0.025,16.691,False,-8.75,SO2@0.01;C2H2@0.01;H2O@0.01;H2S@0.01
+S350,WASP-107 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.5,-6.25,-6.25,-6.0,True,2.423,16.784,False,-6.5,H2O@0.0001;HCN@0.01;H2O@0.01;SO2@1e-06
+S350,WASP-107 b,NO2,transmission,Near Infrared Imager and Slitless Spectrograph (NIRISS),-5.5,-6.25,-5.75,-5.5,True,15.802,16.784,False,-5.75,H2O@0.0001;H2O@0.01;HCN@0.01;SO2@1e-06
