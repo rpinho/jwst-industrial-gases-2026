@@ -1,5 +1,7 @@
 # Industrial-gas technosignatures in public JWST exoplanet spectra (NO2, CFCs, CF4, NF3, SF6)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25191852.svg)](https://doi.org/10.5281/zenodo.25191852)
+
 The question: does any public JWST transmission or eclipse spectrum show the absorption of an industrial pollution
 gas (NO2, CFC-11, CFC-12, CF4, NF3, SF6)? And for each planet, how much of each gas do the data exclude?
 

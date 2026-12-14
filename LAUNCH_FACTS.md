@@ -2,8 +2,8 @@
 
 Facts any announcement may use. Nothing else. Lane rule: nothing posted on X from this lane.
 
-- Repo: https://github.com/rpinho/jwst-industrial-gases-2026 (set at release)
-- DOI: (set at release)
+- Repo: https://github.com/rpinho/jwst-industrial-gases-2026
+- DOI: 10.5281/zenodo.25191852 (https://doi.org/10.5281/zenodo.25191852)
 - What: a pre-registered (frozen) search of every JWST transmission and eclipse spectrum in the NASA Exoplanet
   Archive (2026-12-13) for six industrial pollution gases: NO2, CFC-11, CFC-12, CF4, NF3, SF6, with per-planet limits.
 - Sample: 352 spectra; 323 spectra of 75 planets cover at least one gas band; 649 tests.

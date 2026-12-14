@@ -7,5 +7,6 @@ authors:
     orcid: "https://orcid.org/0009-0006-2744-2599"
 license: CC-BY-4.0
 date-released: 2026-12-14
+doi: "10.5281/zenodo.25191852"
 repository-code: "https://github.com/rpinho/jwst-industrial-gases-2026"
 keywords: [technosignatures, JWST, exoplanet atmospheres, transmission spectroscopy, CFC, NF3, SF6, NO2, pre-registration, null result, upper limits]

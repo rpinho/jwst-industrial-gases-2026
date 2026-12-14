@@ -1,3 +1,11 @@
+7c66258 2026-12-14 07:34:33 -0500 Release: GitHub repo and Zenodo DOI 10.5281/zenodo.25191852
+
+ CITATION.cff        |  1 +
+ LAUNCH_FACTS.md     |  4 ++--
+ README.md           |  2 ++
+ zenodo/deposit.py   | 46 ++++++++++++++++++++++++++++++++++++++++++++++
+ zenodo/receipt.json |  6 ++++++
+ 5 files changed, 57 insertions(+), 2 deletions(-)
 db4ec0c 2026-12-14 07:30:52 -0500 README, LAUNCH_FACTS: referee outcome
 
  LAUNCH_FACTS.md | 5 +++--
